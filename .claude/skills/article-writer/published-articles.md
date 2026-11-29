@@ -62,6 +62,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Getting an outside read on your [X]"**: used in warranty/RMA intake (2026-11-27). Vary next time.
 - **Title shape "How [Actor] Use [AI Keyword] on/for [X]"**: used in driver qualification files (2026-11-28). Rest it for the next few.
 - **Closing H2 "A practical first look at your [X]"**: used in driver qualification files (2026-11-28). Vary next time.
+- **Title shape "[X] Need(s) [AI Keyword], Not [Status quo]"**: used in supplier price increases (2026-11-29). Rest it for the next few.
+- **Closing H2 "Where a [X] review usually begins"**: used in supplier price increases (2026-11-29). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -74,6 +76,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-11-29 — Supplier Price Increases Need AI Agents, Not Spreadsheets · ops (distribution pricing/supplier cost updates) · `supplier-price-increases-ai-agents-distributors`
 - 2026-11-28 — How Fleets Use AI Automation on Driver Qualification Files · logistics (trucking/fleet driver compliance) · `ai-automation-driver-qualification-files-fleets`
 - 2026-11-27 — Put an AI Chatbot on Warranty and RMA Intake · ops (manufacturing/distribution warranty and returns) · `ai-chatbot-warranty-rma-intake-manufacturers`
 - 2026-11-26 — AI Agents That Recover Missed LTL Pickups · logistics (LTL shipping pickup exceptions) · `ai-agents-recover-missed-ltl-pickups`
