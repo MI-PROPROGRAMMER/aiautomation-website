@@ -64,6 +64,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "A practical first look at your [X]"**: used in driver qualification files (2026-11-28). Vary next time.
 - **Title shape "[X] Need(s) [AI Keyword], Not [Status quo]"**: used in supplier price increases (2026-11-29). Rest it for the next few.
 - **Closing H2 "Where a [X] review usually begins"**: used in supplier price increases (2026-11-29). Vary next time.
+- **Title shape "What [an AI Keyword] Means for [X]"**: used in seasonal warehouse hires (2026-11-30). Rest it for the next few.
+- **Closing H2 "Before the next wave of [X] arrives"**: used in seasonal warehouse hires (2026-11-30). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -76,6 +78,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-11-30 — What an AI Chatbot Means for Seasonal Warehouse Hires · logistics (3PL/warehousing peak labor and floor SOPs) · `ai-chatbot-seasonal-warehouse-hires`
 - 2026-11-29 — Supplier Price Increases Need AI Agents, Not Spreadsheets · ops (distribution pricing/supplier cost updates) · `supplier-price-increases-ai-agents-distributors`
 - 2026-11-28 — How Fleets Use AI Automation on Driver Qualification Files · logistics (trucking/fleet driver compliance) · `ai-automation-driver-qualification-files-fleets`
 - 2026-11-27 — Put an AI Chatbot on Warranty and RMA Intake · ops (manufacturing/distribution warranty and returns) · `ai-chatbot-warranty-rma-intake-manufacturers`

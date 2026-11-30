@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00B5E2"/>
+      <stop offset="0.35" stop-color="#002347"/>
+      <stop offset="0.7" stop-color="#00B5E2"/>
+      <stop offset="1" stop-color="#0a3a66"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="150" y="190" fill="#00B5E2" font-size="24" letter-spacing="6" font-family="Georgia, 'Times New Roman', serif">THE JOURNAL</text>
+  <text x="150" y="290" fill="#ffffff" font-size="80" font-weight="bold" font-family="Georgia, 'Times New Roman', serif">Seasonal Warehouse Hires</text>
+  <text x="150" y="360" fill="#cfe5f1" opacity="0.9" font-size="38" font-family="Georgia, 'Times New Roman', serif">An AI chatbot that answers the floor's questions at peak</text>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#cfe5f1">
+    <rect x="150" y="450" width="470" height="70" rx="35" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="185" y="494">Which client wants the insert?</text>
+    <rect x="190" y="545" width="430" height="70" rx="35" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="225" y="589">Is this a two-person lift?</text>
+    <rect x="150" y="640" width="470" height="70" rx="35" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="185" y="684">Where do short picks go?</text>
+    <rect x="190" y="735" width="430" height="70" rx="35" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="225" y="779">Scanner says error 14?</text>
+  </g>
+  <g stroke="#00B5E2" stroke-width="4" fill="none">
+    <path d="M650 485 C 760 485, 760 625, 860 625"/>
+    <path d="M650 580 C 740 580, 760 625, 860 625"/>
+    <path d="M650 675 C 740 675, 760 625, 860 625"/>
+    <path d="M650 770 C 760 770, 760 625, 860 625"/>
+  </g>
+  <polygon points="860,610 885,625 860,640" fill="#00B5E2"/>
+  <rect x="900" y="430" width="300" height="420" rx="34" fill="#001a36" stroke="#00B5E2" stroke-width="4"/>
+  <rect x="1010" y="450" width="80" height="10" rx="5" fill="#5e8aa6"/>
+  <rect x="930" y="490" width="200" height="46" rx="14" fill="#0a3a66"/>
+  <rect x="970" y="555" width="200" height="70" rx="14" fill="#00B5E2" opacity="0.85"/>
+  <rect x="930" y="645" width="170" height="46" rx="14" fill="#0a3a66"/>
+  <rect x="970" y="710" width="200" height="90" rx="14" fill="#00B5E2" opacity="0.85"/>
+  <g stroke="#001a36" stroke-width="6" stroke-linecap="round">
+    <line x1="990" y1="580" x2="1140" y2="580"/>
+    <line x1="990" y1="602" x2="1100" y2="602"/>
+    <line x1="990" y1="735" x2="1150" y2="735"/>
+    <line x1="990" y1="757" x2="1120" y2="757"/>
+    <line x1="990" y1="779" x2="1080" y2="779"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#7fb6d6" font-size="24">
+    <text x="1235" y="520">SOP</text>
+    <text x="1235" y="560">answers</text>
+    <text x="1235" y="680">Leads</text>
+    <text x="1235" y="720">alerted</text>
+    <text x="1235" y="760">on exceptions</text>
+  </g>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accent)"/>
+</svg>
