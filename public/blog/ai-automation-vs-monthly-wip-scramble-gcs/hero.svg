@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3a66"/>
+      <stop offset="0.4" stop-color="#00B5E2"/>
+      <stop offset="0.75" stop-color="#002347"/>
+      <stop offset="1" stop-color="#00B5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="150" y="190" fill="#00B5E2" font-size="24" letter-spacing="6" font-family="Georgia, 'Times New Roman', serif">THE JOURNAL</text>
+  <text x="150" y="290" fill="#ffffff" font-size="84" font-weight="bold" font-family="Georgia, 'Times New Roman', serif">The Monthly WIP Scramble</text>
+  <text x="150" y="360" fill="#cfe5f1" opacity="0.9" font-size="38" font-family="Georgia, 'Times New Roman', serif">AI automation that keeps GC job costs current all month</text>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <line x1="200" y1="820" x2="1300" y2="820" stroke="#5e8aa6" stroke-width="2"/>
+    <line x1="200" y1="460" x2="200" y2="820" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="150" y="450" fill="#7fb6d6" font-size="22">Margin</text>
+    <g fill="#7fb6d6" font-size="22">
+      <text x="270" y="855">Mo 1</text><text x="470" y="855">Mo 2</text><text x="670" y="855">Mo 3</text>
+      <text x="870" y="855">Mo 4</text><text x="1070" y="855">Mo 5</text>
+    </g>
+    <line x1="230" y1="520" x2="1260" y2="520" stroke="#cfe5f1" stroke-width="3" stroke-dasharray="14 12" opacity="0.8"/>
+    <text x="1270" y="527" fill="#cfe5f1" font-size="22" opacity="0.9" text-anchor="end" dy="-18">Projected</text>
+    <polyline points="290,525 490,540 690,585 890,650 1090,720 1240,760" fill="none" stroke="#5e8aa6" stroke-width="5"/>
+    <text x="1240" y="795" fill="#7fb6d6" font-size="22" text-anchor="end">Found at month end</text>
+    <polyline points="290,525 490,535 600,548" fill="none" stroke="#00B5E2" stroke-width="6"/>
+    <circle cx="600" cy="548" r="16" fill="#00B5E2"/>
+    <circle cx="600" cy="548" r="30" fill="none" stroke="#00B5E2" stroke-width="2" opacity="0.6"/>
+    <rect x="640" y="430" width="330" height="64" rx="10" fill="#0a3a66" stroke="#00B5E2" stroke-width="2"/>
+    <text x="662" y="472" fill="#ffffff" font-size="26">Flagged mid-month</text>
+  </g>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accent)"/>
+</svg>
