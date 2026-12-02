@@ -68,6 +68,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Before the next wave of [X] arrives"**: used in seasonal warehouse hires (2026-11-30). Vary next time.
 - **Title shape "AI [Keyword] vs the [X] for [Actor]"**: used in GC WIP reporting (2026-12-01), echoes customs brokerage chatbot (2026-11-24). Rest "X vs Y" titles for the next few.
 - **Closing H2 "Talk through one month's [X] with us"**: used in GC WIP reporting (2026-12-01). Vary next time.
+- **Title shape "Using [AI Keyword] to [Verb] [X]"** (gerund lead): used in 3PL cycle count variances (2026-12-02). Rest it for the next few.
+- **Closing H2 "Bringing your [X] to the table"**: used in 3PL cycle count variances (2026-12-02). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -80,6 +82,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-02 — Using AI Agents to Close 3PL Cycle Count Variances · logistics (3PL/warehouse inventory control, cycle count variances) · `ai-agents-3pl-cycle-count-variances`
 - 2026-12-01 — AI Automation vs the Monthly WIP Scramble for GCs · construction (GC WIP reporting, job cost, surety) · `ai-automation-vs-monthly-wip-scramble-gcs`
 - 2026-11-30 — What an AI Chatbot Means for Seasonal Warehouse Hires · logistics (3PL/warehousing peak labor and floor SOPs) · `ai-chatbot-seasonal-warehouse-hires`
 - 2026-11-29 — Supplier Price Increases Need AI Agents, Not Spreadsheets · ops (distribution pricing/supplier cost updates) · `supplier-price-increases-ai-agents-distributors`
