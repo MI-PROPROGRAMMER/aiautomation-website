@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-label="Driver Pay Questions, Answered by an AI Chatbot">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#002347"/><stop offset="0.3" stop-color="#7fb6d6"/><stop offset="0.6" stop-color="#00B5E2"/><stop offset="1" stop-color="#002347"/></linearGradient>
+</defs>
+<rect width="1500" height="1000" fill="url(#bg)"/>
+<text x="750" y="210" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+<text x="750" y="320" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">Driver Pay Questions,</text>
+<text x="750" y="410" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">Answered by an AI Chatbot</text>
+<text x="750" y="480" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">Every settlement line explained before payday</text>
+<!-- settlement statement -->
+<rect x="250" y="540" width="560" height="310" rx="14" fill="#0a3a66" opacity="0.5" stroke="#5e8aa6" stroke-width="2"/>
+<text x="285" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="3" fill="#7fb6d6">WEEKLY SETTLEMENT</text>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#cfe5f1">
+<text x="285" y="645">Line-haul miles</text><text x="700" y="645" text-anchor="end">$1,742</text>
+<text x="285" y="700">Detention, stop 3</text><text x="700" y="700" text-anchor="end">$150</text>
+<text x="285" y="755">Lumper reimbursement</text><text x="700" y="755" text-anchor="end">$95</text>
+<text x="285" y="810">Fuel advance</text><text x="700" y="810" text-anchor="end">-$200</text>
+</g>
+<g stroke="#00B5E2" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M735 637 l10 10 l20 -22"/><path d="M735 692 l10 10 l20 -22"/><path d="M735 747 l10 10 l20 -22"/><path d="M735 802 l10 10 l20 -22"/>
+</g>
+<!-- connector -->
+<path d="M830 695 C870 695 870 640 905 640" stroke="#5e8aa6" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+<!-- chat bubbles -->
+<rect x="905" y="560" width="345" height="110" rx="22" fill="#cfe5f1" opacity="0.12" stroke="#7fb6d6" stroke-width="2"/>
+<text x="930" y="605" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">Where is my detention</text>
+<text x="930" y="640" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">from Tuesday?</text>
+<rect x="955" y="700" width="295" height="140" rx="22" fill="#00B5E2" opacity="0.9"/>
+<text x="980" y="745" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#001a36">Paid: 3 hrs at stop 3.</text>
+<text x="980" y="780" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#001a36">Arrival 06:10,</text>
+<text x="980" y="815" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#001a36">out 11:05.</text>
+<rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>
