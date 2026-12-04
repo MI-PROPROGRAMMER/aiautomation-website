@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-label="Is AI Automation the Fix for FSMA 204 Traceability?">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fb6d6"/><stop offset="0.5" stop-color="#00B5E2"/><stop offset="1" stop-color="#0a3a66"/></linearGradient>
+</defs>
+<rect width="1500" height="1000" fill="url(#bg)"/>
+<text x="750" y="205" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+<text x="750" y="315" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">FSMA 204 Traceability</text>
+<text x="750" y="405" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">With AI Automation</text>
+<text x="750" y="475" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">Every lot code linked, dock to delivery</text>
+<g font-family="Georgia, 'Times New Roman', serif">
+<rect x="180" y="610" width="230" height="150" rx="14" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<text x="295" y="670" text-anchor="middle" font-size="28" fill="#cfe5f1">Receiving</text>
+<text x="295" y="715" text-anchor="middle" font-size="24" fill="#00B5E2" letter-spacing="2">LOT 4471-B</text>
+<path d="M410 685 H590" stroke="#00B5E2" stroke-width="4"/>
+<path d="M578 673 l14 12 l-14 12" fill="none" stroke="#00B5E2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="680" cy="685" r="88" fill="#002347" stroke="#00B5E2" stroke-width="4"/>
+<text x="680" y="680" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffffff">24h</text>
+<text x="680" y="718" text-anchor="middle" font-size="20" fill="#7fb6d6" letter-spacing="2">READY</text>
+<path d="M768 665 C860 665 880 590 960 590" fill="none" stroke="#7fb6d6" stroke-width="3"/>
+<path d="M768 685 H960" fill="none" stroke="#7fb6d6" stroke-width="3"/>
+<path d="M768 705 C860 705 880 780 960 780" fill="none" stroke="#7fb6d6" stroke-width="3"/>
+<rect x="960" y="560" width="360" height="60" rx="10" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<text x="985" y="600" font-size="24" fill="#cfe5f1">Ship · Store 112 · 4471-B</text>
+<rect x="960" y="655" width="360" height="60" rx="10" fill="#0a3a66" stroke="#00B5E2" stroke-width="3"/>
+<text x="985" y="695" font-size="24" fill="#cfe5f1">Repack · 4471-B → R-208</text>
+<rect x="960" y="750" width="360" height="60" rx="10" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<text x="985" y="790" font-size="24" fill="#cfe5f1">Ship · DC North · 4471-B</text>
+</g>
+<rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>

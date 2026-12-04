@@ -72,6 +72,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Bringing your [X] to the table"**: used in 3PL cycle count variances (2026-12-02). Vary next time.
 - **Title shape "[X], Answered by [an AI Keyword]"**: used in driver pay questions (2026-12-03). Rest it for the next few.
 - **Closing H2 "Giving [Actor] a straight answer on [X]"**: used in driver pay questions (2026-12-03). Vary next time.
+- **Title shape "Is [AI Keyword] the Fix for [X]?"** (yes/no question): used in FSMA 204 traceability (2026-12-04). Rest it for the next few.
+- **Closing H2 "Ahead of [date]: a free look at your [X]"**: used in FSMA 204 traceability (2026-12-04). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -84,6 +86,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-04 — Is AI Automation the Fix for FSMA 204 Traceability? · logistics (cold-chain 3PLs/food distributors, FSMA 204 lot traceability) · `ai-automation-fsma-204-traceability-food-3pls`
 - 2026-12-03 — Driver Pay Questions, Answered by an AI Chatbot · logistics (trucking/fleet driver pay settlements) · `ai-chatbot-driver-pay-questions-fleets`
 - 2026-12-02 — Using AI Agents to Close 3PL Cycle Count Variances · logistics (3PL/warehouse inventory control, cycle count variances) · `ai-agents-3pl-cycle-count-variances`
 - 2026-12-01 — AI Automation vs the Monthly WIP Scramble for GCs · construction (GC WIP reporting, job cost, surety) · `ai-automation-vs-monthly-wip-scramble-gcs`
