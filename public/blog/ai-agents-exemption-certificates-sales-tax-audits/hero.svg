@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000" role="img" aria-label="AI Agents, Exemption Certificates and Sales Tax Audits">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3a66"/>
+      <stop offset="0.5" stop-color="#00B5E2"/>
+      <stop offset="1" stop-color="#0a3a66"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="140" y="215" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="140" y="320" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Exemption Certificates</text>
+  <text x="140" y="410" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Without the Audit Scramble</text>
+  <text x="140" y="475" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="38">How AI agents keep every exempt sale covered</text>
+  <!-- certificate grid: covered, expiring, missing -->
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <g transform="translate(140,560)">
+      <rect width="230" height="250" rx="14" fill="#0a3a66" stroke="#7fb6d6" stroke-width="2"/>
+      <rect x="30" y="40" width="170" height="12" rx="6" fill="#5e8aa6"/>
+      <rect x="30" y="70" width="130" height="12" rx="6" fill="#5e8aa6"/>
+      <rect x="30" y="100" width="150" height="12" rx="6" fill="#5e8aa6"/>
+      <circle cx="115" cy="180" r="34" fill="none" stroke="#00B5E2" stroke-width="6"/>
+      <path d="M98 180 l12 12 l24 -26" fill="none" stroke="#00B5E2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="115" y="290" fill="#cfe5f1" font-size="24" text-anchor="middle">Valid</text>
+    </g>
+    <g transform="translate(420,560)">
+      <rect width="230" height="250" rx="14" fill="#0a3a66" stroke="#7fb6d6" stroke-width="2"/>
+      <rect x="30" y="40" width="170" height="12" rx="6" fill="#5e8aa6"/>
+      <rect x="30" y="70" width="130" height="12" rx="6" fill="#5e8aa6"/>
+      <rect x="30" y="100" width="150" height="12" rx="6" fill="#5e8aa6"/>
+      <rect x="80" y="148" width="70" height="62" rx="6" fill="none" stroke="#7fb6d6" stroke-width="5"/>
+      <line x1="80" y1="166" x2="150" y2="166" stroke="#7fb6d6" stroke-width="5"/>
+      <line x1="97" y1="140" x2="97" y2="156" stroke="#7fb6d6" stroke-width="5"/>
+      <line x1="133" y1="140" x2="133" y2="156" stroke="#7fb6d6" stroke-width="5"/>
+      <text x="115" y="290" fill="#cfe5f1" font-size="24" text-anchor="middle">Renewal sent</text>
+    </g>
+    <g transform="translate(700,560)">
+      <rect width="230" height="250" rx="14" fill="none" stroke="#5e8aa6" stroke-width="2" stroke-dasharray="10 8"/>
+      <text x="115" y="150" fill="#5e8aa6" font-size="90" text-anchor="middle">?</text>
+      <text x="115" y="290" fill="#cfe5f1" font-size="24" text-anchor="middle">Requested</text>
+    </g>
+    <!-- agent arrow into audit-ready report -->
+    <path d="M960 685 L1080 685" stroke="#00B5E2" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1066 668 L1090 685 L1066 702" fill="none" stroke="#00B5E2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(1110,560)">
+      <rect width="250" height="250" rx="14" fill="#002347" stroke="#00B5E2" stroke-width="3"/>
+      <rect x="30" y="45" width="190" height="22" rx="4" fill="#00B5E2" opacity="0.85"/>
+      <rect x="30" y="85" width="160" height="22" rx="4" fill="#00B5E2" opacity="0.65"/>
+      <rect x="30" y="125" width="175" height="22" rx="4" fill="#00B5E2" opacity="0.5"/>
+      <rect x="30" y="165" width="120" height="22" rx="4" fill="#00B5E2" opacity="0.35"/>
+      <text x="125" y="290" fill="#cfe5f1" font-size="24" text-anchor="middle">Audit-ready</text>
+    </g>
+  </g>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>
