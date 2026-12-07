@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#002347"/><stop offset="0.3" stop-color="#7fb6d6"/><stop offset="0.6" stop-color="#00B5E2"/><stop offset="0.85" stop-color="#cfe5f1"/><stop offset="1" stop-color="#002347"/></linearGradient></defs>
+<rect width="1500" height="1000" fill="url(#bg)"/>
+<text x="750" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+<text x="750" y="305" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">A Faster Year-End Close</text>
+<text x="750" y="395" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">Starts With AI Automation</text>
+<text x="750" y="465" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">Gather the data all month, review exceptions at close</text>
+<text x="440" y="612" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#cfe5f1">Manual close</text>
+<rect x="470" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="516.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D1</text>
+<rect x="576" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="622.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D2</text>
+<rect x="682" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="728.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D3</text>
+<rect x="788" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="834.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D4</text>
+<rect x="894" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="940.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D5</text>
+<rect x="1000" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="1046.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D6</text>
+<rect x="1106" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="1152.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D7</text>
+<rect x="1212" y="560" width="92" height="80" rx="10" fill="#5e8aa6"/>
+<text x="1258.0" y="612" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D8</text>
+<text x="440" y="742" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#cfe5f1">With AI automation</text>
+<rect x="470" y="690" width="92" height="80" rx="10" fill="#00B5E2"/>
+<text x="516.0" y="742" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D1</text>
+<rect x="576" y="690" width="92" height="80" rx="10" fill="#00B5E2"/>
+<text x="622.0" y="742" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D2</text>
+<rect x="682" y="690" width="92" height="80" rx="10" fill="#00B5E2"/>
+<text x="728.0" y="742" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#001a36" font-weight="bold">D3</text>
+<rect x="788" y="690" width="92" height="80" rx="10" fill="none" stroke="#7fb6d6" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+<rect x="894" y="690" width="92" height="80" rx="10" fill="none" stroke="#7fb6d6" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+<rect x="1000" y="690" width="92" height="80" rx="10" fill="none" stroke="#7fb6d6" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+<rect x="1106" y="690" width="92" height="80" rx="10" fill="none" stroke="#7fb6d6" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+<rect x="1212" y="690" width="92" height="80" rx="10" fill="none" stroke="#7fb6d6" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+<text x="1046" y="805" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#7fb6d6" font-style="italic">days returned to the team</text>
+<line x1="470" y1="830" x2="1302" y2="830" stroke="#0a3a66" stroke-width="3"/>
+<text x="886" y="868" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="3" fill="#7fb6d6">BUSINESS DAYS TO CLOSE</text>
+<rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>
