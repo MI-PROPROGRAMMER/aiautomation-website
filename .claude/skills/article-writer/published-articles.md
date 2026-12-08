@@ -80,6 +80,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Planning for the [X] after this one"**: used in winter storm freight desk (2026-12-06). Vary next time.
 - **Title shape "A Faster [X] Starts With [AI Keyword]"**: used in year-end close (2026-12-07). Rest it for the next few.
 - **Closing H2 "Starting from your own [X]"**: used in year-end close (2026-12-07). Vary next time.
+- **Title shape "AI [Keyword] for [X]: [Outcome]"** (keyword-first with colon subtitle): used in 3PL client onboarding (2026-12-08). Rest it for the next few.
+- **Closing H2 "Your next [X], mapped before it starts"**: used in 3PL client onboarding (2026-12-08). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -92,6 +94,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-08 — AI Agents for 3PL Onboarding: Faster Client Go-Lives · logistics (3PL/warehousing new client onboarding and go-live) · `ai-agents-3pl-client-onboarding-go-lives`
 - 2026-12-07 — A Faster Year-End Close Starts With AI Automation · ops (distribution/manufacturing back office, month-end and year-end close) · `ai-automation-year-end-close-distributors`
 - 2026-12-06 — The AI Chatbot Your Freight Desk Needs in a Winter Storm · logistics (brokerage/3PL customer service, winter weather disruptions) · `ai-chatbot-freight-desk-winter-storm`
 - 2026-12-05 — AI Agents, Exemption Certificates and Sales Tax Audits · ops (distribution/manufacturing back office, sales tax exemption certificates) · `ai-agents-exemption-certificates-sales-tax-audits`
