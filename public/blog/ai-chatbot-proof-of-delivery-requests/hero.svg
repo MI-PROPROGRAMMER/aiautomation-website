@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#002347"/>
+      <stop offset="0.5" stop-color="#00B5E2"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="130" y="210" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="130" y="310" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Proof of Delivery Requests</text>
+  <text x="130" y="400" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Belong With an AI Chatbot</text>
+  <text x="130" y="465" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="36">From signed delivery to paid invoice, without the inbox chase</text>
+  <!-- Inbox requests -->
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <rect x="130" y="560" width="300" height="56" rx="10" fill="#0a3a66" stroke="#5e8aa6"/>
+    <text x="152" y="596" fill="#cfe5f1" font-size="22">Send POD for PO 4471?</text>
+    <rect x="130" y="632" width="300" height="56" rx="10" fill="#0a3a66" stroke="#5e8aa6"/>
+    <text x="152" y="668" fill="#cfe5f1" font-size="22">Need signed BOL, load 218</text>
+    <rect x="130" y="704" width="300" height="56" rx="10" fill="#0a3a66" stroke="#5e8aa6"/>
+    <text x="152" y="740" fill="#cfe5f1" font-size="22">POD missing for invoice</text>
+    <rect x="130" y="776" width="300" height="56" rx="10" fill="#0a3a66" stroke="#5e8aa6" opacity="0.6"/>
+    <text x="152" y="812" fill="#cfe5f1" font-size="22" opacity="0.6">Delivery receipt, please</text>
+  </g>
+  <!-- Arrow to chatbot -->
+  <path d="M450 696 L560 696" stroke="#00B5E2" stroke-width="6" fill="none"/>
+  <path d="M560 680 L586 696 L560 712 Z" fill="#00B5E2"/>
+  <!-- Chatbot node -->
+  <circle cx="680" cy="696" r="82" fill="#002347" stroke="#00B5E2" stroke-width="5"/>
+  <rect x="636" y="662" width="88" height="62" rx="14" fill="none" stroke="#cfe5f1" stroke-width="5"/>
+  <circle cx="662" cy="693" r="7" fill="#00B5E2"/>
+  <circle cx="698" cy="693" r="7" fill="#00B5E2"/>
+  <path d="M664 724 L654 744 L684 724" fill="#cfe5f1"/>
+  <!-- Arrow to document -->
+  <path d="M776 696 L886 696" stroke="#00B5E2" stroke-width="6" fill="none"/>
+  <path d="M886 680 L912 696 L886 712 Z" fill="#00B5E2"/>
+  <!-- POD document -->
+  <rect x="940" y="545" width="250" height="310" rx="8" fill="#cfe5f1"/>
+  <text x="965" y="592" fill="#002347" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold">DELIVERY RECEIPT</text>
+  <rect x="965" y="615" width="200" height="10" rx="5" fill="#7fb6d6"/>
+  <rect x="965" y="640" width="170" height="10" rx="5" fill="#7fb6d6"/>
+  <rect x="965" y="665" width="190" height="10" rx="5" fill="#7fb6d6"/>
+  <rect x="965" y="690" width="140" height="10" rx="5" fill="#7fb6d6"/>
+  <path d="M968 790 C 995 760, 1015 810, 1040 778 S 1085 800, 1110 772" stroke="#002347" stroke-width="4" fill="none"/>
+  <line x1="965" y1="810" x2="1165" y2="810" stroke="#5e8aa6" stroke-width="2"/>
+  <circle cx="1185" cy="560" r="46" fill="#00B5E2"/>
+  <path d="M1163 560 L1179 577 L1208 545" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Paid tag -->
+  <rect x="1225" y="740" width="150" height="70" rx="12" fill="none" stroke="#00B5E2" stroke-width="4"/>
+  <text x="1300" y="786" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="bold" text-anchor="middle">PAID</text>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>
