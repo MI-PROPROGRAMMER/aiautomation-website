@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#002347"/><stop offset="0.25" stop-color="#00B5E2"/><stop offset="0.55" stop-color="#7fb6d6"/><stop offset="0.8" stop-color="#cfe5f1"/><stop offset="1" stop-color="#002347"/></linearGradient></defs>
+<rect width="1500" height="1000" fill="url(#bg)"/>
+<text x="750" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+<text x="750" y="305" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">Chasing Late Supplier POs</text>
+<text x="750" y="395" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">Where AI Automation Fits</text>
+<text x="750" y="465" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">Hear about the slip a week early, not at the empty dock</text>
+<line x1="250" y1="640" x2="1250" y2="640" stroke="#0a3a66" stroke-width="6" stroke-linecap="round"/>
+<circle cx="250" cy="640" r="16" fill="#cfe5f1"/>
+<text x="250" y="600" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#cfe5f1">PO sent</text>
+<circle cx="520" cy="640" r="16" fill="#00B5E2"/>
+<text x="520" y="600" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#00B5E2">Confirmed</text>
+<circle cx="790" cy="640" r="22" fill="#00B5E2"/>
+<path d="M790 560 L790 610" stroke="#00B5E2" stroke-width="4"/>
+<path d="M790 548 L812 560 L790 572 Z" fill="#00B5E2"/>
+<text x="790" y="530" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#00B5E2" font-weight="bold">Slip flagged</text>
+<circle cx="1250" cy="640" r="16" fill="#5e8aa6"/>
+<text x="1250" y="600" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#7fb6d6">Due date</text>
+<rect x="790" y="690" width="460" height="56" rx="10" fill="#00B5E2" opacity="0.18"/>
+<text x="1020" y="727" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#cfe5f1" font-style="italic">time left to re-plan, split or expedite</text>
+<line x1="250" y1="800" x2="1250" y2="800" stroke="#0a3a66" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 12"/>
+<circle cx="1250" cy="800" r="16" fill="#7fb6d6"/>
+<text x="250" y="850" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#7fb6d6">Manual follow-up: the first signal is an empty receiving dock</text>
+<rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>

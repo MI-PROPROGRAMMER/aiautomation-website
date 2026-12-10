@@ -84,6 +84,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Your next [X], mapped before it starts"**: used in 3PL client onboarding (2026-12-08). Vary next time.
 - **Title shape "[Topic] Belong(s) With [an AI Keyword]"**: used in proof of delivery requests (2026-12-09). Rest it for the next few.
 - **Closing H2 "Turning your [X] into a clear picture"**: used in proof of delivery requests (2026-12-09). Vary next time.
+- **Title shape "[Gerund Task]: Where [AI Keyword] Fits"**: used in late supplier POs (2026-12-10). Rest it for the next few.
+- **Closing H2 "A free read on your [X]"**: used in late supplier POs (2026-12-10). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -96,6 +98,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-10 — Chasing Late Supplier POs: Where AI Automation Fits · ops (manufacturing purchasing, supplier PO expediting) · `ai-automation-late-supplier-pos-manufacturers`
 - 2026-12-09 — Proof of Delivery Requests Belong With an AI Chatbot · logistics (carrier/broker/3PL billing, proof of delivery requests) · `ai-chatbot-proof-of-delivery-requests`
 - 2026-12-08 — AI Agents for 3PL Onboarding: Faster Client Go-Lives · logistics (3PL/warehousing new client onboarding and go-live) · `ai-agents-3pl-client-onboarding-go-lives`
 - 2026-12-07 — A Faster Year-End Close Starts With AI Automation · ops (distribution/manufacturing back office, month-end and year-end close) · `ai-automation-year-end-close-distributors`
