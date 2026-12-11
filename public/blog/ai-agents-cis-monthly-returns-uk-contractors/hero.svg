@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00B5E2"/><stop offset="0.5" stop-color="#7fb6d6"/><stop offset="1" stop-color="#00B5E2"/></linearGradient>
+</defs>
+<rect width="1500" height="1000" fill="url(#bg)"/>
+<text x="150" y="215" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+<text x="150" y="325" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="#ffffff">AI Agents Inside the</text>
+<text x="150" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="#ffffff">Monthly CIS Cycle</text>
+<text x="150" y="490" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">Verify, deduct, issue statements, file by the 19th</text>
+<text x="250" y="595" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="4" fill="#7fb6d6">TAX MONTH ENDS 5TH  ·  STATEMENTS AND RETURN DUE 19TH</text>
+<rect x="250" y="620" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="310.0" y="672" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">6</text>
+<rect x="384" y="620" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="444.0" y="672" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">7</text>
+<rect x="518" y="620" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="578.0" y="672" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">8</text>
+<rect x="652" y="620" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="712.0" y="672" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">9</text>
+<rect x="786" y="620" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="846.0" y="672" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">10</text>
+<rect x="920" y="620" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="980.0" y="672" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">11</text>
+<rect x="1054" y="620" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="1114.0" y="672" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">12</text>
+<rect x="250" y="714" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="310.0" y="766" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">13</text>
+<rect x="384" y="714" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="444.0" y="766" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">14</text>
+<rect x="518" y="714" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="578.0" y="766" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">15</text>
+<rect x="652" y="714" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="712.0" y="766" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">16</text>
+<rect x="786" y="714" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="846.0" y="766" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">17</text>
+<rect x="920" y="714" width="120" height="80" rx="10" fill="#0a3a66" opacity="0.85"/>
+<text x="980.0" y="766" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#cfe5f1">18</text>
+<rect x="1054" y="714" width="120" height="80" rx="10" fill="#00B5E2" opacity="1"/>
+<text x="1114.0" y="766" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#001a36">19</text>
+<path d="M1220 840 l18 18 l34 -40" stroke="#00B5E2" stroke-width="8" fill="none" stroke-linecap="round"/>
+<rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>

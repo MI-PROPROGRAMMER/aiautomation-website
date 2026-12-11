@@ -86,6 +86,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Turning your [X] into a clear picture"**: used in proof of delivery requests (2026-12-09). Vary next time.
 - **Title shape "[Gerund Task]: Where [AI Keyword] Fits"**: used in late supplier POs (2026-12-10). Rest it for the next few.
 - **Closing H2 "A free read on your [X]"**: used in late supplier POs (2026-12-10). Vary next time.
+- **Title shape "AI [Keyword] Inside the [X] for [Actor]"**: used in UK CIS returns (2026-12-11). Rest it for the next few.
+- **Closing H2 "Before the next [deadline] comes round"**: used in UK CIS returns (2026-12-11). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -98,6 +100,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-11 — AI Agents Inside the Monthly CIS Cycle for UK Contractors · construction (UK main contractors, CIS verification/deductions/monthly returns, April 2026 GPS fraud rules) · `ai-agents-cis-monthly-returns-uk-contractors`
 - 2026-12-10 — Chasing Late Supplier POs: Where AI Automation Fits · ops (manufacturing purchasing, supplier PO expediting) · `ai-automation-late-supplier-pos-manufacturers`
 - 2026-12-09 — Proof of Delivery Requests Belong With an AI Chatbot · logistics (carrier/broker/3PL billing, proof of delivery requests) · `ai-chatbot-proof-of-delivery-requests`
 - 2026-12-08 — AI Agents for 3PL Onboarding: Faster Client Go-Lives · logistics (3PL/warehousing new client onboarding and go-live) · `ai-agents-3pl-client-onboarding-go-lives`
