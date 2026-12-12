@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3a66"/>
+      <stop offset="0.35" stop-color="#00B5E2"/>
+      <stop offset="0.65" stop-color="#7fb6d6"/>
+      <stop offset="1" stop-color="#0a3a66"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="140" y="200" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="140" y="300" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">The 3PL Quote Request</text>
+  <text x="140" y="390" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">an AI Chatbot Can Qualify</text>
+  <text x="140" y="455" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="38">From a vague inquiry to a quote-ready lead, overnight</text>
+
+  <!-- Vague inquiry card -->
+  <rect x="140" y="540" width="420" height="290" rx="18" fill="#0a3a66" stroke="#5e8aa6" stroke-width="3"/>
+  <text x="170" y="595" fill="#7fb6d6" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold">Inbound inquiry</text>
+  <text x="170" y="645" fill="#cfe5f1" font-family="Georgia, 'Times New Roman', serif" font-size="24">"Can you send pricing?"</text>
+  <g fill="#5e8aa6" font-family="Georgia, 'Times New Roman', serif" font-size="24">
+    <text x="170" y="700">Orders / month   ?</text>
+    <text x="170" y="740">Active SKUs        ?</text>
+    <text x="170" y="780">Storage type       ?</text>
+  </g>
+
+  <!-- Chatbot node -->
+  <path d="M590 685 L760 685" stroke="#00B5E2" stroke-width="5" fill="none"/>
+  <path d="M760 668 L790 685 L760 702 Z" fill="#00B5E2"/>
+  <circle cx="860" cy="685" r="62" fill="none" stroke="#00B5E2" stroke-width="5"/>
+  <rect x="826" y="660" width="68" height="44" rx="10" fill="#00B5E2"/>
+  <circle cx="846" cy="682" r="6" fill="#001a36"/>
+  <circle cx="874" cy="682" r="6" fill="#001a36"/>
+  <path d="M836 704 L830 722 L852 704 Z" fill="#00B5E2"/>
+  <path d="M930 685 L1000 685" stroke="#00B5E2" stroke-width="5" fill="none"/>
+  <path d="M1000 668 L1030 685 L1000 702 Z" fill="#00B5E2"/>
+
+  <!-- Qualified lead card -->
+  <rect x="1050" y="540" width="330" height="290" rx="18" fill="none" stroke="#00B5E2" stroke-width="4"/>
+  <text x="1075" y="595" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold">Quote-ready</text>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#ffffff">
+    <text x="1115" y="650">Volumes</text>
+    <text x="1115" y="695">SKUs and storage</text>
+    <text x="1115" y="740">Channels</text>
+    <text x="1115" y="785">Call booked</text>
+  </g>
+  <g stroke="#00B5E2" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M1077 642 L1087 652 L1103 634"/>
+    <path d="M1077 687 L1087 697 L1103 679"/>
+    <path d="M1077 732 L1087 742 L1103 724"/>
+    <path d="M1077 777 L1087 787 L1103 769"/>
+  </g>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>
