@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00B5E2"/>
+      <stop offset="0.5" stop-color="#0a3a66"/>
+      <stop offset="1" stop-color="#7fb6d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="140" y="200" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="140" y="300" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold">3PL Client QBRs Run</text>
+  <text x="140" y="395" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold">Smoother on AI Automation</text>
+  <text x="140" y="460" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="38">KPIs assembled, misses explained, deck drafted</text>
+
+  <!-- Source systems -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#cfe5f1">
+    <rect x="140" y="540" width="230" height="62" rx="12" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="255" y="580" text-anchor="middle">WMS</text>
+    <rect x="140" y="622" width="230" height="62" rx="12" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="255" y="662" text-anchor="middle">TMS</text>
+    <rect x="140" y="704" width="230" height="62" rx="12" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="255" y="744" text-anchor="middle">Billing</text>
+    <rect x="140" y="786" width="230" height="62" rx="12" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="255" y="826" text-anchor="middle">Tickets</text>
+  </g>
+  <g stroke="#00B5E2" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M370 571 C 470 571, 470 694, 560 694"/>
+    <path d="M370 653 C 460 653, 470 694, 560 694"/>
+    <path d="M370 735 C 460 735, 470 694, 560 694"/>
+    <path d="M370 817 C 470 817, 470 694, 560 694"/>
+  </g>
+  <circle cx="575" cy="694" r="16" fill="#00B5E2"/>
+
+  <!-- Scorecard -->
+  <rect x="620" y="530" width="780" height="330" rx="20" fill="#0a3a66" stroke="#5e8aa6" stroke-width="3"/>
+  <text x="660" y="585" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="bold">Quarterly scorecard</text>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">
+    <text x="660" y="645">On-time ship</text>
+    <rect x="900" y="625" width="380" height="22" rx="11" fill="#001a36"/>
+    <rect x="900" y="625" width="352" height="22" rx="11" fill="#00B5E2"/>
+    <text x="660" y="705">Order accuracy</text>
+    <rect x="900" y="685" width="380" height="22" rx="11" fill="#001a36"/>
+    <rect x="900" y="685" width="368" height="22" rx="11" fill="#7fb6d6"/>
+    <text x="660" y="765">Dock-to-stock</text>
+    <rect x="900" y="745" width="380" height="22" rx="11" fill="#001a36"/>
+    <rect x="900" y="745" width="300" height="22" rx="11" fill="#00B5E2"/>
+    <text x="660" y="825">Billing accuracy</text>
+    <rect x="900" y="805" width="380" height="22" rx="11" fill="#001a36"/>
+    <rect x="900" y="805" width="340" height="22" rx="11" fill="#7fb6d6"/>
+  </g>
+  <circle cx="1325" cy="756" r="14" fill="none" stroke="#00B5E2" stroke-width="3"/>
+  <text x="1325" y="764" text-anchor="middle" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold">i</text>
+
+  <rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>

@@ -90,6 +90,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Before the next [deadline] comes round"**: used in UK CIS returns (2026-12-11). Vary next time.
 - **Title shape "The [X] an AI [Keyword] Can [Verb] [When]"**: used in 3PL quote requests (2026-12-12). Rest it for the next few.
 - **Closing H2 "What your last [N] [X] could tell you"**: used in 3PL quote requests (2026-12-12). Vary next time.
+- **Title shape "[X] Run(s) Smoother on [AI Keyword]"**: used in 3PL client QBRs (2026-12-13). Rest it for the next few.
+- **Closing H2 "Getting your next [X] off the spreadsheet"**: used in 3PL client QBRs (2026-12-13). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -102,6 +104,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-13 — 3PL Client QBRs Run Smoother on AI Automation · logistics (3PL/warehousing account management, client quarterly business reviews and KPI reporting) · `ai-automation-3pl-customer-qbrs`
 - 2026-12-12 — The 3PL Quote Request an AI Chatbot Can Qualify Overnight · logistics (3PL/warehousing sales, inbound quote request qualification) · `ai-chatbot-3pl-quote-requests`
 - 2026-12-11 — AI Agents Inside the Monthly CIS Cycle for UK Contractors · construction (UK main contractors, CIS verification/deductions/monthly returns, April 2026 GPS fraud rules) · `ai-agents-cis-monthly-returns-uk-contractors`
 - 2026-12-10 — Chasing Late Supplier POs: Where AI Automation Fits · ops (manufacturing purchasing, supplier PO expediting) · `ai-automation-late-supplier-pos-manufacturers`
