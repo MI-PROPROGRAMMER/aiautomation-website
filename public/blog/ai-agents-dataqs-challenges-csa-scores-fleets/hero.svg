@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.8" r="0.55">
+      <stop offset="0" stop-color="#00B5E2" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#00B5E2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3a66"/>
+      <stop offset="0.35" stop-color="#00B5E2"/>
+      <stop offset="0.7" stop-color="#7fb6d6"/>
+      <stop offset="1" stop-color="#0a3a66"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <rect width="1500" height="1000" fill="url(#glow)"/>
+  <text x="140" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+  <text x="140" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">AI Agents as the</text>
+  <text x="140" y="395" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">DataQs Desk</text>
+  <text x="140" y="460" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">Every roadside inspection reviewed, not just the obvious ones</text>
+  <text x="140" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="4" fill="#7fb6d6">THIS WEEK'S NEW RECORDS</text>
+  
+  <rect x="140" y="545" width="1220" height="48" rx="8" fill="#0a3a66" opacity="0.55"/>
+  <circle cx="170" cy="569" r="8" fill="#5e8aa6"/>
+  <text x="195" y="577" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#ffffff">Inspection 01</text>
+  <text x="420" y="577" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1" opacity="0.85">Brake adj. 393.47</text>
+  <rect x="1270" y="554" width="70" height="30" rx="15" fill="none" stroke="#5e8aa6" stroke-width="2"/>
+  <text x="1305.0" y="575" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="2" fill="#5e8aa6">OK</text>
+  <rect x="140" y="607" width="1220" height="48" rx="8" fill="#0a3a66" opacity="0.55"/>
+  <circle cx="170" cy="631" r="8" fill="#00B5E2"/>
+  <text x="195" y="639" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#ffffff">Inspection 02</text>
+  <text x="420" y="639" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1" opacity="0.85">Lamp inop. 393.9</text>
+  <rect x="1060" y="616" width="280" height="30" rx="15" fill="none" stroke="#00B5E2" stroke-width="2"/>
+  <text x="1200.0" y="637" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="2" fill="#00B5E2">REPAIRED ON SITE</text>
+  <rect x="140" y="669" width="1220" height="48" rx="8" fill="#0a3a66" opacity="0.55"/>
+  <circle cx="170" cy="693" r="8" fill="#00B5E2"/>
+  <text x="195" y="701" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#ffffff">Inspection 03</text>
+  <text x="420" y="701" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1" opacity="0.85">Wrong carrier USDOT</text>
+  <rect x="1075" y="678" width="265" height="30" rx="15" fill="none" stroke="#00B5E2" stroke-width="2"/>
+  <text x="1207.5" y="699" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="2" fill="#00B5E2">FLAG FOR REVIEW</text>
+  <rect x="140" y="731" width="1220" height="48" rx="8" fill="#0a3a66" opacity="0.55"/>
+  <circle cx="170" cy="755" r="8" fill="#5e8aa6"/>
+  <text x="195" y="763" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#ffffff">Inspection 04</text>
+  <text x="420" y="763" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1" opacity="0.85">HOS 395.8</text>
+  <rect x="1135" y="740" width="205" height="30" rx="15" fill="none" stroke="#5e8aa6" stroke-width="2"/>
+  <text x="1237.5" y="761" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="2" fill="#5e8aa6">MATCHES ELD</text>
+  <rect x="140" y="793" width="1220" height="48" rx="8" fill="#0a3a66" opacity="0.55"/>
+  <circle cx="170" cy="817" r="8" fill="#00B5E2"/>
+  <text x="195" y="825" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#ffffff">Crash 05</text>
+  <text x="420" y="825" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1" opacity="0.85">Rear strike by motorist</text>
+  <rect x="1090" y="802" width="250" height="30" rx="15" fill="none" stroke="#00B5E2" stroke-width="2"/>
+  <text x="1215.0" y="823" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="2" fill="#00B5E2">PREVENTABILITY</text>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accentLine)"/>
+</svg>
