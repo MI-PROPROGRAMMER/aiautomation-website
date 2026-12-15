@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00B5E2"/>
+      <stop offset="0.4" stop-color="#7fb6d6"/>
+      <stop offset="0.7" stop-color="#0a3a66"/>
+      <stop offset="1" stop-color="#00B5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="140" y="200" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="140" y="300" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Posted Load Calls:</text>
+  <text x="140" y="390" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Should an AI Chatbot Pick Up?</text>
+  <text x="140" y="455" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="38">Screen every carrier caller before a rep picks up</text>
+
+  <!-- Incoming calls -->
+  <g fill="#0a3a66" stroke="#5e8aa6" stroke-width="3">
+    <rect x="140" y="530" width="230" height="52" rx="26"/>
+    <rect x="140" y="598" width="230" height="52" rx="26"/>
+    <rect x="140" y="666" width="230" height="52" rx="26"/>
+    <rect x="140" y="734" width="230" height="52" rx="26"/>
+    <rect x="140" y="802" width="230" height="52" rx="26"/>
+  </g>
+  <g fill="#cfe5f1" font-family="Georgia, 'Times New Roman', serif" font-size="22">
+    <text x="170" y="564">Still available?</text>
+    <text x="170" y="632">What's the weight?</text>
+    <text x="170" y="700">Pickup window?</text>
+    <text x="170" y="768">What does it pay?</text>
+    <text x="170" y="836">Still available?</text>
+  </g>
+  <g stroke="#5e8aa6" stroke-width="3" fill="none">
+    <path d="M370 556 C 470 556, 470 690, 560 690"/>
+    <path d="M370 624 C 470 624, 470 690, 560 690"/>
+    <path d="M370 692 L 560 690"/>
+    <path d="M370 760 C 470 760, 470 690, 560 690"/>
+    <path d="M370 828 C 470 828, 470 690, 560 690"/>
+  </g>
+
+  <!-- Chatbot screen -->
+  <rect x="560" y="575" width="360" height="230" rx="22" fill="#002347" stroke="#00B5E2" stroke-width="4"/>
+  <text x="740" y="630" text-anchor="middle" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold">AI chatbot</text>
+  <g fill="#cfe5f1" font-family="Georgia, 'Times New Roman', serif" font-size="22">
+    <text x="600" y="680">✓ Load status and details</text>
+    <text x="600" y="720">✓ MC, equipment, rate ask</text>
+    <text x="600" y="760">✓ Identity rules checked</text>
+  </g>
+
+  <!-- Handoff -->
+  <path d="M920 690 L 1060 690" stroke="#00B5E2" stroke-width="5"/>
+  <polygon points="1060,676 1088,690 1060,704" fill="#00B5E2"/>
+  <rect x="1100" y="610" width="260" height="160" rx="22" fill="#0a3a66" stroke="#7fb6d6" stroke-width="3"/>
+  <text x="1230" y="670" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold">Carrier rep</text>
+  <text x="1230" y="712" text-anchor="middle" fill="#cfe5f1" font-family="Georgia, 'Times New Roman', serif" font-size="22">Verified carriers only</text>
+  <text x="1230" y="746" text-anchor="middle" fill="#7fb6d6" font-family="Georgia, 'Times New Roman', serif" font-size="22">Ready to book</text>
+
+  <rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>
