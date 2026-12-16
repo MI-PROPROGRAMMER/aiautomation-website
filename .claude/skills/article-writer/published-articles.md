@@ -96,6 +96,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "What a [N]-month look back usually reveals"**: used in DataQs/CSA inspection review (2026-12-14). Vary next time.
 - **Title shape "[Topic]: Should an AI [Keyword] [Verb] First?"** (topic plus colon plus should-question): used in posted-load carrier calls (2026-12-15). Rest it for the next few.
 - **Closing H2 "Sizing up your own [X] traffic"**: used in posted-load carrier calls (2026-12-15). Vary next time.
+- **Title shape "AI [Keyword] Meets the [X]"**: used in 1099 threshold/W-9 compliance (2026-12-16). Rest it for the next few.
+- **Closing H2 "A [X] season with fewer surprises"**: used in 1099 threshold/W-9 compliance (2026-12-16). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -108,6 +110,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-16 — AI Automation Meets the New $2,000 1099 Threshold · ops (distribution/manufacturing back-office AP, 1099 reporting under the OBBBA $2,000 threshold, W-9 collection and TIN mismatches) · `ai-automation-1099-threshold-w9-vendor-compliance`
 - 2026-12-15 — Posted Load Calls: Should an AI Chatbot Pick Up First? · logistics (freight brokerage carrier sales, inbound carrier calls on posted loads, carrier identity verification) · `ai-chatbot-carrier-calls-posted-loads`
 - 2026-12-14 — AI Agents as the DataQs Desk for Mid-Size Fleets · logistics (trucking/fleet safety, roadside inspection and crash review, DataQs challenges and CSA scores) · `ai-agents-dataqs-challenges-csa-scores-fleets`
 - 2026-12-13 — 3PL Client QBRs Run Smoother on AI Automation · logistics (3PL/warehousing account management, client quarterly business reviews and KPI reporting) · `ai-automation-3pl-customer-qbrs`
