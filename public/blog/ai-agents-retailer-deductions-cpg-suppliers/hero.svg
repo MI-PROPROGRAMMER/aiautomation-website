@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00B5E2"/><stop offset="0.3" stop-color="#002347"/><stop offset="0.6" stop-color="#7fb6d6"/><stop offset="1" stop-color="#00B5E2"/></linearGradient></defs>
+<rect width="1500" height="1000" fill="url(#bg)"/>
+<text x="750" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+<text x="750" y="290" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="#ffffff">Retailer Deductions Pile Up.</text>
+<text x="750" y="380" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="#ffffff">AI Agents Work Them Down.</text>
+<text x="750" y="445" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#cfe5f1" opacity="0.9">Every short payment matched, checked and sorted in time</text>
+<rect x="170" y="520" width="300" height="38" rx="5" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<rect x="186" y="534" width="150" height="10" rx="3" fill="#7fb6d6" opacity="0.7"/>
+<text x="454" y="547" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#cfe5f1">-$312</text>
+<rect x="176" y="568" width="300" height="38" rx="5" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<rect x="192" y="582" width="138" height="10" rx="3" fill="#7fb6d6" opacity="0.7"/>
+<text x="460" y="595" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#cfe5f1">-$1840</text>
+<rect x="182" y="616" width="300" height="38" rx="5" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<rect x="198" y="630" width="126" height="10" rx="3" fill="#7fb6d6" opacity="0.7"/>
+<text x="466" y="643" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#cfe5f1">-$96</text>
+<rect x="188" y="664" width="300" height="38" rx="5" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<rect x="204" y="678" width="114" height="10" rx="3" fill="#7fb6d6" opacity="0.7"/>
+<text x="472" y="691" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#cfe5f1">-$745</text>
+<rect x="194" y="712" width="300" height="38" rx="5" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<rect x="210" y="726" width="102" height="10" rx="3" fill="#7fb6d6" opacity="0.7"/>
+<text x="478" y="739" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#cfe5f1">-$2210</text>
+<rect x="200" y="760" width="300" height="38" rx="5" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+<rect x="216" y="774" width="90" height="10" rx="3" fill="#7fb6d6" opacity="0.7"/>
+<text x="484" y="787" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#cfe5f1">-$480</text>
+<text x="320" y="850" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#7fb6d6">Short payments</text>
+<line x1="500" y1="665" x2="640" y2="665" stroke="#00B5E2" stroke-width="4"/>
+<polygon points="640,655 660,665 640,675" fill="#00B5E2"/>
+<circle cx="740" cy="665" r="78" fill="#002347" stroke="#00B5E2" stroke-width="5"/>
+<text x="740" y="658" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" fill="#ffffff">AI</text>
+<text x="740" y="690" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">agent</text>
+<path d="M818 665 C 880 665, 880 560, 950 560" stroke="#5e8aa6" stroke-width="4" fill="none"/>
+<rect x="955" y="530" width="370" height="60" rx="8" fill="#0a3a66" stroke="#5e8aa6" stroke-width="3"/>
+<text x="1140" y="569" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ffffff">Accept as valid</text>
+<path d="M818 665 C 880 665, 880 665, 950 665" stroke="#7fb6d6" stroke-width="4" fill="none"/>
+<rect x="955" y="635" width="370" height="60" rx="8" fill="#0a3a66" stroke="#7fb6d6" stroke-width="3"/>
+<text x="1140" y="674" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ffffff">Review</text>
+<path d="M818 665 C 880 665, 880 770, 950 770" stroke="#00B5E2" stroke-width="4" fill="none"/>
+<rect x="955" y="740" width="370" height="60" rx="8" fill="#0a3a66" stroke="#00B5E2" stroke-width="3"/>
+<text x="1140" y="779" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ffffff">Dispute with backup</text>
+<text x="1140" y="850" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#7fb6d6">Your team decides</text>
+<rect x="0" y="994" width="1500" height="6" fill="url(#bar)"/>
+</svg>
