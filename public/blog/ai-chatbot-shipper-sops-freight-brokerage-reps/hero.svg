@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-label="An AI chatbot reps can ask about every shipper's SOP">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00B5E2"/>
+      <stop offset="0.5" stop-color="#7fb6d6"/>
+      <stop offset="1" stop-color="#00B5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="150" y="230" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="150" y="330" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Every Shipper's Rules,</text>
+  <text x="150" y="420" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">One Place to Ask</text>
+  <text x="150" y="485" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="36">AI chatbots for freight brokerage shipper SOPs</text>
+  <!-- stacked SOP cards feeding a chat answer -->
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <rect x="150" y="560" width="300" height="250" rx="14" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <rect x="175" y="585" width="300" height="250" rx="14" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2" opacity="0.9"/>
+    <rect x="200" y="610" width="300" height="250" rx="14" fill="#002347" stroke="#7fb6d6" stroke-width="2"/>
+    <text x="225" y="655" fill="#00B5E2" font-size="24" letter-spacing="3">SHIPPER SOP</text>
+    <rect x="225" y="680" width="240" height="10" rx="5" fill="#5e8aa6"/>
+    <rect x="225" y="710" width="200" height="10" rx="5" fill="#5e8aa6"/>
+    <rect x="225" y="740" width="220" height="10" rx="5" fill="#5e8aa6"/>
+    <rect x="225" y="770" width="170" height="10" rx="5" fill="#5e8aa6"/>
+    <path d="M540 735 L700 735" stroke="#00B5E2" stroke-width="5" stroke-dasharray="14 10"/>
+    <path d="M700 735 l-20 -14 v28 z" fill="#00B5E2"/>
+    <rect x="740" y="575" width="560" height="100" rx="22" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="770" y="635" fill="#cfe5f1" font-size="30">Does this shipper pay detention?</text>
+    <rect x="800" y="700" width="560" height="150" rx="22" fill="#00B5E2" opacity="0.15" stroke="#00B5E2" stroke-width="2"/>
+    <text x="830" y="755" fill="#ffffff" font-size="30">Yes, after 2 hours, with email</text>
+    <text x="830" y="795" fill="#ffffff" font-size="30">approval first. Source: SOP p.4</text>
+  </g>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accent)"/>
+</svg>
