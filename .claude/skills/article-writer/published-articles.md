@@ -102,6 +102,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Putting a number on your [X] backlog"**: used in retailer deductions (2026-12-17). Vary next time.
 - **Title shape "An AI [Keyword] [Actor] Can Ask About [X]"**: used in shipper SOPs for brokerage reps (2026-12-18). Rest it for the next few.
 - **Closing H2 "Testing your desk against its own [X]"**: used in shipper SOPs for brokerage reps (2026-12-18). Vary next time.
+- **Title shape "[Outcome Phrase], [Past Participle]: AI [Keyword] for [Actor]"** (short outcome lead, colon, keyword phrase): used in trucking toll reconciliation (2026-12-19). Rest it for the next few.
+- **Closing H2 "Where your [X] goes next quarter"**: used in trucking toll reconciliation (2026-12-19). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -114,6 +116,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-19 — Every Toll, Checked: AI Automation for Trucking Fleets · logistics (trucking/fleet back office, toll reconciliation, plate-rate charges, violation notices, toll bill-backs to customers and owner-operators) · `ai-automation-trucking-toll-reconciliation-fleets`
 - 2026-12-18 — An AI Chatbot Reps Can Ask About Every Shipper's SOP · logistics (freight brokerage account management, shipper-specific SOPs, covering reps and new hires, accessorial approvals) · `ai-chatbot-shipper-sops-freight-brokerage-reps`
 - 2026-12-17 — Retailer Deductions Pile Up. AI Agents Work Them Down. · ops (CPG suppliers/distributors selling into big-box retail, retailer deductions and compliance chargebacks, OTIF fines, dispute windows) · `ai-agents-retailer-deductions-cpg-suppliers`
 - 2026-12-16 — AI Automation Meets the New $2,000 1099 Threshold · ops (distribution/manufacturing back-office AP, 1099 reporting under the OBBBA $2,000 threshold, W-9 collection and TIN mismatches) · `ai-automation-1099-threshold-w9-vendor-compliance`
