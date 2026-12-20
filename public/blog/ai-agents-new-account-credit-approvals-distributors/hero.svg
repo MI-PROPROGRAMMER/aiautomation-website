@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.8" r="0.55"><stop offset="0" stop-color="#00B5E2" stop-opacity="0.12"/><stop offset="1" stop-color="#00B5E2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fb6d6"/><stop offset="0.35" stop-color="#00B5E2"/><stop offset="0.7" stop-color="#0a3a66"/><stop offset="1" stop-color="#00B5E2"/></linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <rect width="1500" height="1000" fill="url(#glow)"/>
+  <text x="140" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+  <text x="140" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="bold" fill="#ffffff">New Accounts, Approved Sooner</text>
+  <text x="140" y="370" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">AI agents for distributor credit onboarding</text>
+  <rect x="140" y="560" width="180" height="150" rx="12" fill="#0a3a66" opacity="0.75" stroke="#5e8aa6" stroke-width="2"/>
+  <circle cx="230" cy="610" r="24" fill="none" stroke="#00B5E2" stroke-width="4"/>
+  <path d="M218 611 l9 9 l17 -19" fill="none" stroke="#00B5E2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="230" y="680" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">Application</text>
+  <path d="M324 635 l16 0" stroke="#7fb6d6" stroke-width="3" opacity="0.7"/>
+  <rect x="344" y="560" width="180" height="150" rx="12" fill="#0a3a66" opacity="0.75" stroke="#5e8aa6" stroke-width="2"/>
+  <circle cx="434" cy="610" r="24" fill="none" stroke="#00B5E2" stroke-width="4"/>
+  <path d="M422 611 l9 9 l17 -19" fill="none" stroke="#00B5E2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="434" y="680" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">Trade refs</text>
+  <path d="M528 635 l16 0" stroke="#7fb6d6" stroke-width="3" opacity="0.7"/>
+  <rect x="548" y="560" width="180" height="150" rx="12" fill="#0a3a66" opacity="0.75" stroke="#5e8aa6" stroke-width="2"/>
+  <circle cx="638" cy="610" r="24" fill="none" stroke="#00B5E2" stroke-width="4"/>
+  <path d="M626 611 l9 9 l17 -19" fill="none" stroke="#00B5E2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="638" y="680" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">Bank ref</text>
+  <path d="M732 635 l16 0" stroke="#7fb6d6" stroke-width="3" opacity="0.7"/>
+  <rect x="752" y="560" width="180" height="150" rx="12" fill="#0a3a66" opacity="0.75" stroke="#5e8aa6" stroke-width="2"/>
+  <circle cx="842" cy="610" r="24" fill="none" stroke="#00B5E2" stroke-width="4"/>
+  <path d="M830 611 l9 9 l17 -19" fill="none" stroke="#00B5E2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="842" y="680" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">Bureau check</text>
+  <path d="M936 635 l16 0" stroke="#7fb6d6" stroke-width="3" opacity="0.7"/>
+  <rect x="956" y="560" width="180" height="150" rx="12" fill="#0a3a66" opacity="0.75" stroke="#5e8aa6" stroke-width="2"/>
+  <circle cx="1046" cy="610" r="24" fill="none" stroke="#00B5E2" stroke-width="4"/>
+  <path d="M1034 611 l9 9 l17 -19" fill="none" stroke="#00B5E2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1046" y="680" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#cfe5f1">Certificates</text>
+  <path d="M1144 635 l24 0 m-10 -10 l10 10 l-10 10" fill="none" stroke="#00B5E2" stroke-width="4" stroke-linecap="round"/>
+  <rect x="1180" y="580" width="180" height="110" rx="55" fill="#00B5E2"/>
+  <text x="1270" y="645" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" fill="#002347">First order</text>
+  <text x="140" y="800" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#7fb6d6">Complete file first, decision still yours</text>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accentLine)"/>
+</svg>
