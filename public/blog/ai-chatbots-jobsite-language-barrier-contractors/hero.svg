@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.25" r="0.5"><stop offset="0" stop-color="#00B5E2" stop-opacity="0.13"/><stop offset="1" stop-color="#00B5E2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00B5E2"/><stop offset="0.5" stop-color="#0a3a66"/><stop offset="0.8" stop-color="#7fb6d6"/><stop offset="1" stop-color="#00B5E2"/></linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <rect width="1500" height="1000" fill="url(#glow)"/>
+  <text x="140" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+  <text x="140" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">One Jobsite,</text>
+  <text x="140" y="395" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">Every Language</text>
+  <text x="140" y="460" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#cfe5f1" opacity="0.9">AI chatbots for multilingual construction crews</text>
+  <path d="M620 745 a130 130 0 0 1 260 0 z" fill="#00B5E2"/><rect x="590" y="745" width="320" height="24" rx="12" fill="#7fb6d6"/><rect x="735" y="600" width="30" height="145" rx="12" fill="#cfe5f1"/>
+  <line x1="500" y1="605" x2="600" y2="690" stroke="#5e8aa6" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="140" y="545" width="360" height="120" rx="18" fill="#0a3a66" stroke="#7fb6d6" stroke-width="2"/>
+  <text x="166" y="589" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="3" fill="#00B5E2">ENGLISH</text>
+  <text x="166" y="631" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#ffffff">Which gate is open?</text>
+  <line x1="500" y1="770" x2="600" y2="740" stroke="#5e8aa6" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="140" y="710" width="360" height="120" rx="18" fill="#0a3a66" stroke="#7fb6d6" stroke-width="2"/>
+  <text x="166" y="754" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="3" fill="#00B5E2">ESPAÑOL</text>
+  <text x="166" y="796" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#ffffff">¿Qué puerta está abierta?</text>
+  <line x1="1000" y1="605" x2="900" y2="690" stroke="#5e8aa6" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="1000" y="545" width="360" height="120" rx="18" fill="#0a3a66" stroke="#7fb6d6" stroke-width="2"/>
+  <text x="1026" y="589" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="3" fill="#00B5E2">POLSKI</text>
+  <text x="1026" y="631" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#ffffff">Która brama jest otwarta?</text>
+  <line x1="1000" y1="770" x2="900" y2="740" stroke="#5e8aa6" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="1000" y="710" width="360" height="120" rx="18" fill="#0a3a66" stroke="#7fb6d6" stroke-width="2"/>
+  <text x="1026" y="754" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="3" fill="#00B5E2">PORTUGUÊS</text>
+  <text x="1026" y="796" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#ffffff">Qual portão está aberto?</text>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accentLine)"/>
+</svg>
