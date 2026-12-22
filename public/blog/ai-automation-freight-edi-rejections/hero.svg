@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.8" r="0.55"><stop offset="0" stop-color="#00B5E2" stop-opacity="0.12"/><stop offset="1" stop-color="#00B5E2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fb6d6"/><stop offset="0.35" stop-color="#00B5E2"/><stop offset="0.7" stop-color="#0a3a66"/><stop offset="1" stop-color="#00B5E2"/></linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <rect width="1500" height="1000" fill="url(#glow)"/>
+  <text x="140" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+  <text x="140" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">From Rejected EDI</text>
+  <text x="140" y="395" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="bold" fill="#ffffff">to Paid Freight</text>
+  <text x="140" y="460" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">AI automation for freight EDI exceptions</text>
+  <line x1="230" y1="660" x2="1270" y2="660" stroke="#5e8aa6" stroke-width="4"/>
+  <circle cx="230" cy="660" r="62" fill="#0a3a66" stroke="#7fb6d6" stroke-width="4"/>
+  <text x="230" y="674" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#ffffff">204</text>
+  <text x="230" y="770" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="3" fill="#cfe5f1">TENDER</text>
+  <circle cx="490" cy="660" r="62" fill="#0a3a66" stroke="#7fb6d6" stroke-width="4"/>
+  <text x="490" y="674" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#ffffff">990</text>
+  <text x="490" y="770" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="3" fill="#cfe5f1">ACCEPT</text>
+  <circle cx="750" cy="660" r="62" fill="#0a3a66" stroke="#7fb6d6" stroke-width="4"/>
+  <text x="750" y="674" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#ffffff">214</text>
+  <text x="750" y="770" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="3" fill="#cfe5f1">STATUS</text>
+  <circle cx="1010" cy="660" r="62" fill="#0a3a66" stroke="#00B5E2" stroke-width="4"/>
+  <text x="1010" y="674" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#ffffff">210</text>
+  <text x="1010" y="770" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="3" fill="#cfe5f1">INVOICE</text>
+  <circle cx="1270" cy="660" r="62" fill="#00B5E2" stroke="#00B5E2" stroke-width="4"/>
+  <text x="1270" y="674" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#001a36">$</text>
+  <text x="1270" y="770" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="3" fill="#cfe5f1">PAID</text>
+  <path d="M 1010 598 C 1010 520, 880 520, 880 598" fill="none" stroke="#00B5E2" stroke-width="3" stroke-dasharray="10 8"/>
+  <polygon points="872,590 888,590 880,606" fill="#00B5E2"/>
+  <rect x="890" y="478" width="240" height="40" rx="20" fill="#001a36" stroke="#00B5E2" stroke-width="2"/>
+  <text x="1010" y="505" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="2" fill="#00B5E2">REJECTED, FIXED</text>
+  <rect x="140" y="820" width="1220" height="2" fill="#0a3a66"/>
+  <text x="140" y="860" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#7fb6d6">Tender, status and invoice exceptions closed before they age</text>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accentLine)"/>
+</svg>

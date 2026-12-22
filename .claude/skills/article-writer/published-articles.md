@@ -108,6 +108,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Getting new customers to their first order sooner"**: used in distributor new-account credit approvals (2026-12-20). Vary next time.
 - **Title shape "AI [Keyword] Bridge(s) the [X] on [Y]"**: used in multilingual jobsite safety (2026-12-21). Rest it for the next few.
 - **Closing H2 "Hearing from every [X] on site"**: used in multilingual jobsite safety (2026-12-21). Vary next time.
+- **Title shape "From [A] to [B] With AI [Keyword]"**: used in freight EDI rejections (2026-12-22). Rest it for the next few.
+- **Closing H2 "A cleaner path from [A] to [B]"**: used in freight EDI rejections (2026-12-22). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -120,6 +122,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-22 — From Rejected EDI to Paid Freight With AI Automation · logistics (carrier/broker billing and EDI operations, 204 tender response, 214 status gaps, rejected 210 invoices, shipper billing cutoffs) · `ai-automation-freight-edi-rejections`
 - 2026-12-21 — AI Chatbots Bridge the Language Barrier on Jobsites · construction (GC/contractor jobsite safety communication, multilingual crews, site rules, toolbox talks, OSHA/HSE language expectations) · `ai-chatbots-jobsite-language-barrier-contractors`
 - 2026-12-20 — AI Agents Take the Wait Out of New-Account Credit Approvals · ops (distribution/manufacturing credit and AR, new-account credit applications, trade and bank references, B2B customer onboarding) · `ai-agents-new-account-credit-approvals-distributors`
 - 2026-12-19 — Every Toll, Checked: AI Automation for Trucking Fleets · logistics (trucking/fleet back office, toll reconciliation, plate-rate charges, violation notices, toll bill-backs to customers and owner-operators) · `ai-automation-trucking-toll-reconciliation-fleets`
