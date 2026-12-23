@@ -110,6 +110,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Hearing from every [X] on site"**: used in multilingual jobsite safety (2026-12-21). Vary next time.
 - **Title shape "From [A] to [B] With AI [Keyword]"**: used in freight EDI rejections (2026-12-22). Rest it for the next few.
 - **Closing H2 "A cleaner path from [A] to [B]"**: used in freight EDI rejections (2026-12-22). Vary next time.
+- **Title shape "[X] Deserve(s) an AI [Keyword]"**: used in reefer temperature alarms (2026-12-23). Rest it for the next few.
+- **Closing H2 "Seeing how your own [X] are handled today"**: used in reefer temperature alarms (2026-12-23). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -122,6 +124,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-23 — Reefer Temperature Alarms Deserve an AI Agent · logistics (reefer carriers, brokers and cold-chain 3PLs, in-transit temperature alarm triage, driver contact, FDA Sanitary Transportation temperature evidence, UK ATP) · `ai-agents-reefer-temperature-alarms-cold-chain`
 - 2026-12-22 — From Rejected EDI to Paid Freight With AI Automation · logistics (carrier/broker billing and EDI operations, 204 tender response, 214 status gaps, rejected 210 invoices, shipper billing cutoffs) · `ai-automation-freight-edi-rejections`
 - 2026-12-21 — AI Chatbots Bridge the Language Barrier on Jobsites · construction (GC/contractor jobsite safety communication, multilingual crews, site rules, toolbox talks, OSHA/HSE language expectations) · `ai-chatbots-jobsite-language-barrier-contractors`
 - 2026-12-20 — AI Agents Take the Wait Out of New-Account Credit Approvals · ops (distribution/manufacturing credit and AR, new-account credit applications, trade and bank references, B2B customer onboarding) · `ai-agents-new-account-credit-approvals-distributors`
