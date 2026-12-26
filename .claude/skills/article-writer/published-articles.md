@@ -116,6 +116,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "What your [X] say(s) about your [Y]"**: used in inbound vendor routing guide compliance (2026-12-24). Vary next time.
 - **Title shape "[X] Are an AI [Keyword] Problem"**: used in hazmat paperwork errors (2026-12-25). Rest it for the next few.
 - **Closing H2 "Bringing [X] into the open"**: used in hazmat paperwork errors (2026-12-25). Vary next time.
+- **Title shape "AI [Keyword] [Verb] [X] Before [Event]"** (keyword-first verb sentence with a before-clause): used in supplier COA verification (2026-12-26). Rest it for the next few.
+- **Closing H2 "Putting the [X] back in front of the [Y]"**: used in supplier COA verification (2026-12-26). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -128,6 +130,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-26 — AI Agents Check Supplier COAs Before Lots Hit the Line · ops (food, supplement and specialty chemical manufacturing quality/receiving, supplier certificate of analysis verification, 21 CFR 111.75 supplier qualification, Part 117 supplier verification, lot release) · `ai-agents-supplier-coa-verification-manufacturers`
 - 2026-12-25 — Hazmat Paperwork Errors Are an AI Automation Problem · logistics (shippers, distributors, 3PLs and DTC brands shipping regulated goods, hazmat/dangerous goods paperwork, SDS-to-item-master gaps, lithium batteries, carrier DG rejections, PHMSA penalties) · `ai-automation-hazmat-shipping-paperwork-errors`
 - 2026-12-24 — Inbound Vendor Compliance Gets Easier With an AI Chatbot · logistics (inbound freight/procurement at distributors, manufacturers and 3PLs, supplier routing guide questions, carrier assignment, ASN and appointment rules, non-compliant receipts) · `ai-chatbot-inbound-vendor-routing-guide-compliance`
 - 2026-12-23 — Reefer Temperature Alarms Deserve an AI Agent · logistics (reefer carriers, brokers and cold-chain 3PLs, in-transit temperature alarm triage, driver contact, FDA Sanitary Transportation temperature evidence, UK ATP) · `ai-agents-reefer-temperature-alarms-cold-chain`
