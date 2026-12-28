@@ -120,6 +120,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Putting the [X] back in front of the [Y]"**: used in supplier COA verification (2026-12-26). Vary next time.
 - **Title shape "An AI [Keyword] at Every [X] on the [Y]"**: used in shop floor machine operators (2026-12-27). Rest it for the next few.
 - **Closing H2 "Listening to your [X] first"**: used in shop floor machine operators (2026-12-27). Vary next time.
+- **Title shape "What [Seasonal Event] Teach(es) [Actor] About [AI Keyword]"**: used in 3PL January returns (2026-12-28). Rest it for the next few.
+- **Closing H2 "Walking through your [X] with us"**: used in 3PL January returns (2026-12-28). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -132,6 +134,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-28 — What January Returns Teach 3PLs About AI Automation · logistics (3PL/warehousing reverse logistics, post-holiday returns surge, unidentified returns, client-specific disposition rules, dock-to-stock, client return status inquiries, returns billing) · `ai-automation-3pl-january-returns-backlog`
 - 2026-12-27 — An AI Chatbot at Every Machine on the Shop Floor · ops (manufacturing plant operations, machine operator questions on fault codes, changeovers, setup sheets and specs, tribal knowledge loss, unplanned downtime, controlled work instructions) · `ai-chatbot-shop-floor-machine-operators`
 - 2026-12-26 — AI Agents Check Supplier COAs Before Lots Hit the Line · ops (food, supplement and specialty chemical manufacturing quality/receiving, supplier certificate of analysis verification, 21 CFR 111.75 supplier qualification, Part 117 supplier verification, lot release) · `ai-agents-supplier-coa-verification-manufacturers`
 - 2026-12-25 — Hazmat Paperwork Errors Are an AI Automation Problem · logistics (shippers, distributors, 3PLs and DTC brands shipping regulated goods, hazmat/dangerous goods paperwork, SDS-to-item-master gaps, lithium batteries, carrier DG rejections, PHMSA penalties) · `ai-automation-hazmat-shipping-paperwork-errors`

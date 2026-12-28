@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.7" r="0.5">
+      <stop offset="0" stop-color="#00B5E2" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00B5E2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00B5E2" stop-opacity="0.0"/>
+      <stop offset="0.5" stop-color="#00B5E2" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#00B5E2" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <rect width="1500" height="1000" fill="url(#glow)"/>
+  <text x="140" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+  <text x="140" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="#ffffff">What January Returns</text>
+  <text x="140" y="392" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="#ffffff">Teach 3PLs About AI</text>
+  <text x="140" y="462" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">Identify, route, restock and bill every return</text>
+
+  <!-- inbound parcel pile -->
+  <g transform="translate(150,560)">
+    <rect x="0" y="140" width="90" height="70" rx="6" fill="#0a3a66" stroke="#5e8aa6" stroke-width="3"/>
+    <rect x="100" y="150" width="80" height="60" rx="6" fill="#0a3a66" stroke="#5e8aa6" stroke-width="3"/>
+    <rect x="40" y="80" width="90" height="62" rx="6" fill="#0a3a66" stroke="#7fb6d6" stroke-width="3"/>
+    <rect x="60" y="20" width="70" height="58" rx="6" fill="#0a3a66" stroke="#5e8aa6" stroke-width="3"/>
+    <text x="0" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#7fb6d6">Inbound returns</text>
+  </g>
+
+  <!-- conveyor / flow -->
+  <line x1="370" y1="740" x2="700" y2="740" stroke="#5e8aa6" stroke-width="6" stroke-dasharray="18 12"/>
+  <polygon points="700,725 730,740 700,755" fill="#5e8aa6"/>
+
+  <!-- AI node -->
+  <circle cx="820" cy="740" r="78" fill="#002347" stroke="#00B5E2" stroke-width="5"/>
+  <circle cx="820" cy="740" r="52" fill="none" stroke="#00B5E2" stroke-width="2" opacity="0.5"/>
+  <text x="820" y="752" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="bold" fill="#ffffff">AI</text>
+
+  <!-- branches -->
+  <path d="M898 720 C 990 650, 1040 620, 1120 620" fill="none" stroke="#00B5E2" stroke-width="5"/>
+  <path d="M898 740 L 1120 740" fill="none" stroke="#7fb6d6" stroke-width="5"/>
+  <path d="M898 760 C 990 830, 1040 860, 1120 860" fill="none" stroke="#5e8aa6" stroke-width="5"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ffffff">
+    <rect x="1120" y="590" width="250" height="60" rx="10" fill="#0a3a66" stroke="#00B5E2" stroke-width="3"/>
+    <text x="1245" y="630" text-anchor="middle">Restock</text>
+    <rect x="1120" y="710" width="250" height="60" rx="10" fill="#0a3a66" stroke="#7fb6d6" stroke-width="3"/>
+    <text x="1245" y="750" text-anchor="middle">Refurbish</text>
+    <rect x="1120" y="830" width="250" height="60" rx="10" fill="#0a3a66" stroke="#5e8aa6" stroke-width="3"/>
+    <text x="1245" y="870" text-anchor="middle">Client review</text>
+  </g>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accent)"/>
+</svg>
