@@ -1,0 +1,87 @@
+export const frontmatter = {
+  title: "Fictitious Pickups: Why Shippers Need AI Agents at the Dock",
+  excerpt:
+    "Fictitious pickups now make up about a quarter of reported cargo crime, and the average theft keeps getting bigger. The fix starts with what your dock knows before it releases a load.",
+  date: "2026-12-29",
+  author: "ApexifyLabs Team",
+  tags: ["Logistics", "AI Agents", "Cargo Theft", "Shippers", "Warehousing", "Freight Fraud"],
+  heroImage: "/blog/ai-agents-fictitious-pickups-shipper-dock/hero.svg",
+  seoDescription:
+    "How AI agents help shippers and 3PL warehouses stop fictitious pickups by checking every truck, driver and late change against the tender before freight leaves.",
+  readingTime: "4 min read",
+};
+
+AI agents help shippers stop fictitious pickups by checking every arriving truck against the load it claims to be picking up: the tendered carrier, the broker's confirmation, the carrier's public registration and any change made since the tender. When something does not line up, the agent holds the release and flags it. Your dock staff still make the call.
+
+## How big is the fictitious pickup problem for shippers?
+
+Bigger in dollars than in headcount, which is exactly why it is easy to underestimate. Verisk CargoNet [estimated](https://www.verisk.com/company/newsroom/cargo-theft-losses-surge-to-estimated-$725-million-in-2025-verisk-cargonet-analysis-reveals/) that cargo theft losses across the US and Canada reached nearly $725 million in 2025, a 60% increase on 2024. The trend has carried into this year. In its [third-quarter 2026 data](https://www.fleetequipmentmag.com/q3-2026-cargo-theft-losses-verisk/), CargoNet recorded 547 supply chain crime incidents, down 33% year over year, while estimated losses rose 12% to $230.1 million. Year to date, the average value of a theft with a documented value climbed 72%, to $448,456.
+
+Fictitious pickups are a growing share of that picture. CargoNet counted 138 in the third quarter, and their share of reported incidents rose from 18% to about 25%. Overhaul's first-quarter report, [covered by CCJ](https://www.ccjdigital.com/business/article/15825885/why-cargo-thieves-are-getting-harder-to-catch), found that deceptive pickup, identity theft and carrier impersonation rose 31% year over year, and that warehouses accounted for 41% of theft locations.
+
+Put simply: there are fewer thefts, the ones that happen are worth far more, and more of them start with someone driving up to a dock and being handed the freight.
+
+## What does a fictitious pickup actually look like at the dock?
+
+It usually looks like a normal Tuesday. A truck arrives with a load number, a plausible carrier name on the door and a driver who knows the appointment time. The paperwork matches the bill of lading closely enough. The shipping clerk loads the trailer, gets a signature and moves on to the next door.
+
+The deception happened earlier, somewhere upstream. CargoNet describes criminals combining "digital deception with traditional theft tactics to identify, intercept and redirect high-value shipments," using compromised business email, internet-based phone systems and transportation apps to impersonate real companies. CCJ reports that some groups spend more than $10,000 on vinyl wraps to make a tractor look like a legitimate carrier, or buy established carriers outright and inherit their load board logins, phone numbers and email contacts.
+
+By the time the truck reaches your gate, the fraud has already passed through a tender, a broker and often a carrier packet. The dock is the last point where anyone can still compare what was booked with what showed up.
+
+## Why do manual pickup checks break down in peak season?
+
+Because the checks that would catch most of these schemes are tedious, and they compete with the job the dock is measured on: getting trucks loaded and out on time.
+
+Most shipping offices already have a policy. Confirm the carrier name. Check the driver's license. Match the truck to the tender. The [FMCSA's fraud guidance](https://www.fmcsa.dot.gov/mission/help/broker-and-carrier-fraud-and-identity-theft) says much the same: verify phone numbers through the public SAFER system rather than the numbers on the paperwork, confirm the truck and trailer match the contracted carrier, and keep photos and plate numbers.
+
+In practice, the information needed to do that sits in several places at once. The tender lives in the TMS or a shipper portal. The broker's rate confirmation is in someone's inbox. A change of carrier or pickup number arrived by email two hours ago and was forwarded to the dock as a sticky note. The clerk at door 14 sees none of it, only a driver, a load number and a line of trucks behind him.
+
+The timing makes it worse. Verisk CargoNet [warned on December 21](https://www.verisk.com/company/newsroom/holiday-freight-theft-incidents-reach-five-year-high-as-verisk-cargonet-warns-of-shipment-diversion-tactics/) that holiday freight theft incidents involving stolen freight reached a five-year high in 2025, and CCJ notes that the stretch between Christmas and New Year's has historically carried the highest theft volume of the year. That is the same week many shipping offices run on skeleton crews and covering staff.
+
+## How do AI agents verify a pickup before freight is released?
+
+An AI agent does the cross-checking that a careful, unhurried person would do, on every load, and finishes it before the truck reaches the door. It works from the records you already have and answers one question: does everything we know about this pickup agree?
+
+Here is where it looks, at a level any operations leader will recognize:
+
+1. **The original tender.** Which carrier and which broker were booked, for which load, on which date, and with which pickup reference.
+2. **Every change since.** Carrier swaps, new pickup numbers, revised appointment times or a different delivery address, and who requested each change from which email address or phone number.
+3. **The carrier's public identity.** Whether the carrier on the paperwork matches its registration, and whether the contact details being used match the details on file rather than the ones in the latest message.
+4. **What actually arrived.** The carrier name, truck and trailer details and driver information captured at check-in, compared against all of the above.
+5. **The pattern around it.** Whether this load looks like the high-value, quick-to-resell freight that the theft reports keep highlighting, and whether several anomalies are stacking up on the same shipment.
+
+When the picture is consistent, the agent stays out of the way and the truck loads as normal. When something is off, it holds the release and tells the right person what does not match and why, in plain language, with the supporting records attached.
+
+The judgment calls stay with your people. An agent can tell you that the carrier on the gate log was not the carrier on the tender and that the change came from a look-alike email domain. A person decides whether to call the broker, call the police or wave the truck through.
+
+## Manual dock checks vs an AI agent: what changes?
+
+Most of the difference is in consistency. A person can do every one of these checks. The question is whether they can do all of them on every load, at 5 a.m., during the last week of December.
+
+| Check | Typical manual process | With an AI agent |
+|---|---|---|
+| Tender vs arriving carrier | Clerk compares a printed BOL to the name on the door | Every check-in compared against the tender record automatically |
+| Late carrier or pickup changes | Forwarded emails, verbal updates, sticky notes | Every change logged with its source and flagged if it came from an unfamiliar contact |
+| Carrier contact verification | Done when someone remembers, often using numbers from the paperwork | Contact details checked against the carrier's public registration and your own history |
+| High-value loads | Same process as every other load | Extra scrutiny applied automatically to the freight types thieves target |
+| Off-hours and holiday coverage | Covering staff with less context | Same checks, same standard, every shift |
+| Record of what was checked | Whatever the clerk wrote down | A time-stamped trail for claims, insurers and law enforcement |
+
+That last row matters more than it looks. When a load does go missing, the questions from your insurer and your customer arrive fast. A clean record of what was verified, by whom and when shortens that conversation considerably.
+
+## Where should a shipper or 3PL begin?
+
+Not with a new system for the dock. Most of the value comes from connecting information you already hold so the person releasing the freight can see it. Three questions usually show where the exposure sits:
+
+1. **How do carrier and pickup changes reach your dock today?** If the honest answer includes forwarded emails and phone calls, that is the most likely entry point for a diversion.
+2. **Which of your loads would a thief actually want?** Electronics, metals, food and beverage and other easily resold freight deserve a different standard from the rest of the schedule.
+3. **What does a covering clerk see on a holiday shift?** If the answer is less than your regular team sees, the gap is in the information flow, not the people.
+
+A related problem sits one step upstream with your brokers. We have written about how [double brokering slips past mid-size brokerages](/blog/double-brokering-fraud-mid-size-brokerages) and how [AI-assisted carrier vetting compares with manual reviews](/blog/carrier-vetting-manual-vs-ai-assisted-scoring). If your team also fields inbound calls from carriers, our piece on [whether an AI chatbot should answer posted load calls](/blog/ai-chatbot-carrier-calls-posted-loads) covers identity checks at that stage. For the broader picture of what we build for freight and warehouse operations, see our [logistics work](/industries/logistics).
+
+## Testing your release process before the next peak
+
+The thieves in these reports are betting on two things: that the dock will trust paperwork that looks right, and that nobody will compare it with the original booking until the freight is long gone. An AI agent removes both bets without slowing a single legitimate truck, because it does its checking before the driver ever reaches the window.
+
+If you would like to know how exposed your own shipping office is, we offer a **completely free automation audit**. We will look at how tenders, changes and check-ins move through your operation today and show you where a pickup could slip through. No commitment and no sales deck. → <a href="https://calendly.com/mi-tech0786" target="_blank" rel="noopener noreferrer">Book your free audit</a>
