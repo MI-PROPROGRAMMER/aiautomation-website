@@ -124,6 +124,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Walking through your [X] with us"**: used in 3PL January returns (2026-12-28). Vary next time.
 - **Title shape "[Threat]: Why [Actor] Need [AI Keyword] at the [Place]"** (threat, colon, why-clause): used in fictitious pickups (2026-12-29). Rest it for the next few.
 - **Closing H2 "Testing your [X] before the next [Y]"**: used in fictitious pickups (2026-12-29). Vary next time.
+- **Title shape "[Topic] Questions and the [Actor] AI [Keyword]"** (topic noun phrase plus "and the" keyword phrase): used in distributor part cross-references (2026-12-30). Rest it for the next few.
+- **Closing H2 "Bring us a week of [X]"**: used in distributor part cross-references (2026-12-30). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -136,6 +138,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2026-12-30 — Cross-Reference Questions and the Distributor AI Chatbot · ops (industrial, electrical, plumbing and MRO distributors, inside sales and counter, competitor/OEM part cross-references, discontinued part supersessions, spec-based searches, market-basket RFQ lists, lost-demand tracking) · `ai-chatbot-distributor-part-cross-reference-questions`
 - 2026-12-29 — Fictitious Pickups: Why Shippers Need AI Agents at the Dock · logistics (shippers and 3PL warehouses, cargo theft and fictitious/deceptive pickups, carrier impersonation, late carrier and pickup changes, dock release verification, holiday theft peak) · `ai-agents-fictitious-pickups-shipper-dock`
 - 2026-12-28 — What January Returns Teach 3PLs About AI Automation · logistics (3PL/warehousing reverse logistics, post-holiday returns surge, unidentified returns, client-specific disposition rules, dock-to-stock, client return status inquiries, returns billing) · `ai-automation-3pl-january-returns-backlog`
 - 2026-12-27 — An AI Chatbot at Every Machine on the Shop Floor · ops (manufacturing plant operations, machine operator questions on fault codes, changeovers, setup sheets and specs, tribal knowledge loss, unplanned downtime, controlled work instructions) · `ai-chatbot-shop-floor-machine-operators`

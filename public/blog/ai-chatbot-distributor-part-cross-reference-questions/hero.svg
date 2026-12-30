@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001a36"/><stop offset="1" stop-color="#002347"/></linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.8" r="0.55"><stop offset="0" stop-color="#00B5E2" stop-opacity="0.13"/><stop offset="1" stop-color="#00B5E2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfe5f1"/><stop offset="0.3" stop-color="#00B5E2"/><stop offset="0.65" stop-color="#0a3a66"/><stop offset="1" stop-color="#00B5E2"/></linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <rect width="1500" height="1000" fill="url(#glow)"/>
+  <text x="140" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="6" fill="#00B5E2">THE JOURNAL</text>
+  <text x="140" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="#ffffff">Do You Have an Equivalent?</text>
+  <text x="140" y="368" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#cfe5f1" opacity="0.9">An AI chatbot for distributor cross-references</text>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <!-- incoming part numbers -->
+    <text x="140" y="458" font-size="18" letter-spacing="3" fill="#7fb6d6">CUSTOMER REQUEST</text>
+    <rect x="140" y="475" width="330" height="62" rx="8" fill="#0a3a66" opacity="0.7" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="165" y="515" font-size="24" letter-spacing="2" fill="#cfe5f1">CMP-4471-SS</text>
+    <rect x="140" y="555" width="330" height="62" rx="8" fill="#0a3a66" opacity="0.7" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="165" y="595" font-size="24" letter-spacing="2" fill="#cfe5f1">OEM 88-210B (disc.)</text>
+    <rect x="140" y="635" width="330" height="62" rx="8" fill="#0a3a66" opacity="0.7" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="165" y="675" font-size="24" letter-spacing="2" fill="#cfe5f1">1/2" 316 SS VALVE</text>
+    <rect x="140" y="715" width="330" height="62" rx="8" fill="#0a3a66" opacity="0.7" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="165" y="755" font-size="24" letter-spacing="2" fill="#cfe5f1">XR-90 RELAY</text>
+    <!-- connector lines -->
+    <path d="M470 506 C 560 506, 600 600, 660 626" stroke="#00B5E2" stroke-width="2.5" fill="none"/>
+    <path d="M470 586 C 560 586, 600 620, 660 626" stroke="#00B5E2" stroke-width="2.5" fill="none"/>
+    <path d="M470 666 C 560 666, 600 630, 660 626" stroke="#00B5E2" stroke-width="2.5" fill="none"/>
+    <path d="M470 746 C 560 746, 600 640, 660 626" stroke="#7fb6d6" stroke-width="2.5" fill="none" stroke-dasharray="8 8"/>
+    <!-- chatbot hub -->
+    <circle cx="720" cy="626" r="62" fill="#002347" stroke="#00B5E2" stroke-width="3"/>
+    <rect x="690" y="604" width="60" height="38" rx="10" fill="#00B5E2"/>
+    <polygon points="700,642 712,642 700,656" fill="#00B5E2"/>
+    <circle cx="707" cy="623" r="4" fill="#001a36"/><circle cx="720" cy="623" r="4" fill="#001a36"/><circle cx="733" cy="623" r="4" fill="#001a36"/>
+    <!-- outputs -->
+    <path d="M782 600 L 880 520" stroke="#00B5E2" stroke-width="2.5"/>
+    <path d="M782 626 L 880 626" stroke="#00B5E2" stroke-width="2.5"/>
+    <path d="M782 652 L 880 732" stroke="#7fb6d6" stroke-width="2.5" stroke-dasharray="8 8"/>
+    <rect x="880" y="480" width="500" height="80" rx="12" fill="#00B5E2" opacity="0.92"/>
+    <text x="905" y="515" font-size="22" fill="#001a36">Direct match: your SKU 30-1182</text>
+    <text x="905" y="545" font-size="18" letter-spacing="2" fill="#002347">142 IN STOCK · SOURCE: XREF TABLE</text>
+    <rect x="880" y="586" width="500" height="80" rx="12" fill="#00B5E2" opacity="0.75"/>
+    <text x="905" y="621" font-size="22" fill="#001a36">Supersession found, thread changes</text>
+    <text x="905" y="651" font-size="18" letter-spacing="2" fill="#002347">CONFIRM SPEC WITH CUSTOMER</text>
+    <rect x="880" y="692" width="500" height="80" rx="12" fill="none" stroke="#cfe5f1" stroke-width="2"/>
+    <text x="905" y="727" font-size="22" fill="#cfe5f1">No approved match on file</text>
+    <text x="905" y="757" font-size="18" letter-spacing="2" fill="#7fb6d6">ROUTED TO INSIDE SALES</text>
+  </g>
+  <rect x="140" y="810" width="1240" height="2" fill="#0a3a66"/>
+  <text x="140" y="856" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#7fb6d6">Answered from your catalog, with the hard ones handed to a rep</text>
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accentLine)"/>
+</svg>
