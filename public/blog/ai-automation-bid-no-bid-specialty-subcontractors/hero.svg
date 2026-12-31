@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-label="Smarter bid/no-bid calls for subcontractors with AI automation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3a66"/>
+      <stop offset="0.5" stop-color="#00B5E2"/>
+      <stop offset="1" stop-color="#0a3a66"/>
+    </linearGradient>
+    <linearGradient id="funnel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a3a66" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00B5E2" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="140" y="215" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="140" y="320" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Smarter Bid/No-Bid Calls</text>
+  <text x="140" y="410" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">for Subcontractors</text>
+  <text x="140" y="475" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="38">AI automation sorts the invites. Estimators make the call.</text>
+
+  <!-- incoming invitations -->
+  <g fill="none" stroke="#7fb6d6" stroke-width="3">
+    <g transform="translate(160,560)"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(275,545)"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(390,570)"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(505,550)"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(220,650)"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(335,665)"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(450,655)"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(280,750)" opacity="0.6"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+    <g transform="translate(400,755)" opacity="0.6"><rect width="90" height="60" rx="6"/><path d="M0 0 L45 34 L90 0"/></g>
+  </g>
+
+  <!-- funnel -->
+  <path d="M660 560 L900 560 L830 700 L830 820 L730 820 L730 700 Z" fill="url(#funnel)" stroke="#00B5E2" stroke-width="3"/>
+  <path d="M610 680 L650 680" stroke="#5e8aa6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M640 668 L656 680 L640 692" fill="none" stroke="#5e8aa6" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- ranked shortlist -->
+  <path d="M920 690 L975 690" stroke="#00B5E2" stroke-width="4" stroke-linecap="round"/>
+  <path d="M962 676 L980 690 L962 704" fill="none" stroke="#00B5E2" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="26">
+    <rect x="1000" y="575" width="380" height="62" rx="8" fill="#0a3a66" stroke="#00B5E2" stroke-width="2"/>
+    <circle cx="1032" cy="606" r="12" fill="#00B5E2"/>
+    <text x="1058" y="615" fill="#ffffff">Strong fit · bid</text>
+    <rect x="1000" y="655" width="380" height="62" rx="8" fill="#0a3a66" stroke="#7fb6d6" stroke-width="2"/>
+    <circle cx="1032" cy="686" r="12" fill="#7fb6d6"/>
+    <text x="1058" y="695" fill="#cfe5f1">Review terms</text>
+    <rect x="1000" y="735" width="380" height="62" rx="8" fill="none" stroke="#5e8aa6" stroke-width="2"/>
+    <circle cx="1032" cy="766" r="12" fill="none" stroke="#5e8aa6" stroke-width="3"/>
+    <text x="1058" y="775" fill="#7fb6d6">Polite decline</text>
+  </g>
+
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accent)"/>
+</svg>
