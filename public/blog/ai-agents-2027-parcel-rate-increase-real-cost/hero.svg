@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00B5E2"/>
+      <stop offset="0.5" stop-color="#7fb6d6"/>
+      <stop offset="1" stop-color="#00B5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#cfe5f1" stroke-width="1">
+    <line x1="100" y1="560" x2="1400" y2="560"/>
+    <line x1="100" y1="640" x2="1400" y2="640"/>
+    <line x1="100" y1="720" x2="1400" y2="720"/>
+    <line x1="100" y1="800" x2="1400" y2="800"/>
+  </g>
+  <text x="150" y="200" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="150" y="300" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">The Real 2027</text>
+  <text x="150" y="390" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Parcel Increase</text>
+  <text x="150" y="455" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="38">What AI agents find behind the 5.9% headline</text>
+
+  <!-- Headline bar -->
+  <text x="150" y="560" fill="#7fb6d6" font-family="Georgia, 'Times New Roman', serif" font-size="26">Headline</text>
+  <rect x="330" y="530" width="420" height="44" rx="6" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+  <text x="770" y="562" fill="#cfe5f1" font-family="Georgia, 'Times New Roman', serif" font-size="28">5.9%</text>
+
+  <!-- Real cost stacked bar -->
+  <text x="150" y="660" fill="#7fb6d6" font-family="Georgia, 'Times New Roman', serif" font-size="26">Your bill</text>
+  <rect x="330" y="630" width="420" height="44" rx="6" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+  <rect x="750" y="630" width="120" height="44" fill="#5e8aa6"/>
+  <rect x="870" y="630" width="110" height="44" fill="#7fb6d6"/>
+  <rect x="980" y="630" width="150" height="44" rx="6" fill="#00B5E2"/>
+  <text x="1150" y="662" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold">?</text>
+
+  <!-- Legend -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#cfe5f1">
+    <rect x="330" y="740" width="22" height="22" fill="#5e8aa6"/>
+    <text x="362" y="758">Residential</text>
+    <rect x="540" y="740" width="22" height="22" fill="#7fb6d6"/>
+    <text x="572" y="758">Delivery area</text>
+    <rect x="770" y="740" width="22" height="22" fill="#00B5E2"/>
+    <text x="802" y="758">Handling and fuel</text>
+  </g>
+  <line x1="330" y1="820" x2="1350" y2="820" stroke="#00B5E2" stroke-width="2" opacity="0.4"/>
+  <text x="330" y="860" fill="#7fb6d6" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="3">REPRICED SHIPMENT BY SHIPMENT</text>
+
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accent)"/>
+</svg>

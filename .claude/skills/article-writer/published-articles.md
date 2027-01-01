@@ -128,6 +128,8 @@ If your draft uses any of the items below, rewrite. Add a new item here whenever
 - **Closing H2 "Bring us a week of [X]"**: used in distributor part cross-references (2026-12-30). Vary next time.
 - **Title shape "[Adjective] [X] for [Actor] With AI [Keyword]"** (comparative outcome lead, keyword at the end): used in subcontractor bid/no-bid triage (2026-12-31). Rest it for the next few.
 - **Closing H2 "Your [X], sorted by [Y]"**: used in subcontractor bid/no-bid triage (2026-12-31). Vary next time.
+- **Title shape "AI [Keyword] Show(s) What [X] Really Cost(s)"** (keyword-first verb sentence with a what-clause): used in 2027 parcel rate increase (2027-01-01). Rest it for the next few.
+- **Closing H2 "What can your own [X] settle this [month]?"**: used in 2027 parcel rate increase (2027-01-01). Vary next time.
 - **Closing H2 "Where we fit"** — used in distributor cash application; the AP chatbot article used "What it looks like when it is built for your AP office". Vary the closing heading each time.
 
 ## Title-shape diversity rule
@@ -140,6 +142,7 @@ Each new article picks its own anchor stat. Don't reuse a previously-featured he
 
 ## Articles (newest first)
 
+- 2027-01-01 — AI Agents Show What the 2027 Parcel Increase Really Costs · logistics (parcel shippers: DTC brands, distributors and 3PL clients, 2027 UPS/FedEx/USPS general rate increases, surcharge and ZIP reclassification impact, repricing shipment history, invoice monitoring against rate cards) · `ai-agents-2027-parcel-rate-increase-real-cost`
 - 2026-12-31 — Smarter Bid/No-Bid Calls for Subs With AI Automation · construction (specialty subcontractors: electrical, mechanical, plumbing, fire protection, drywall estimating desks, invitation-to-bid triage, bid/no-bid criteria, bonding/LD/payment term flags, addenda tracking, polite declines, win/loss learning) · `ai-automation-bid-no-bid-specialty-subcontractors`
 - 2026-12-30 — Cross-Reference Questions and the Distributor AI Chatbot · ops (industrial, electrical, plumbing and MRO distributors, inside sales and counter, competitor/OEM part cross-references, discontinued part supersessions, spec-based searches, market-basket RFQ lists, lost-demand tracking) · `ai-chatbot-distributor-part-cross-reference-questions`
 - 2026-12-29 — Fictitious Pickups: Why Shippers Need AI Agents at the Dock · logistics (shippers and 3PL warehouses, cargo theft and fictitious/deceptive pickups, carrier impersonation, late carrier and pickup changes, dock release verification, holiday theft peak) · `ai-agents-fictitious-pickups-shipper-dock`
