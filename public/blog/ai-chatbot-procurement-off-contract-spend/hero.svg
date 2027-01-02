@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001a36"/>
+      <stop offset="1" stop-color="#002347"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3a66"/>
+      <stop offset="0.35" stop-color="#00B5E2"/>
+      <stop offset="0.7" stop-color="#7fb6d6"/>
+      <stop offset="1" stop-color="#00B5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#bg)"/>
+  <text x="150" y="200" fill="#00B5E2" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6">THE JOURNAL</text>
+  <text x="150" y="300" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Procurement AI Chatbots</text>
+  <text x="150" y="390" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold">Keep Spend on Contract</text>
+  <text x="150" y="455" fill="#cfe5f1" opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-size="36">The right supplier, answered at the moment of purchase</text>
+
+  <!-- Chat bubbles: requests -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="24">
+    <rect x="150" y="540" width="380" height="64" rx="18" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="175" y="580" fill="#cfe5f1">Who do we buy bearings from?</text>
+    <rect x="150" y="630" width="380" height="64" rx="18" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="175" y="670" fill="#cfe5f1">Do I need a PO for this?</text>
+    <rect x="150" y="720" width="380" height="64" rx="18" fill="#0a3a66" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="175" y="760" fill="#cfe5f1">Approved vendor is out of stock</text>
+  </g>
+
+  <!-- Routing hub -->
+  <g stroke="#00B5E2" stroke-width="3" fill="none">
+    <path d="M530 572 C 620 572, 620 662, 700 662"/>
+    <path d="M530 662 L 700 662"/>
+    <path d="M530 752 C 620 752, 620 662, 700 662"/>
+  </g>
+  <circle cx="750" cy="662" r="50" fill="#002347" stroke="#00B5E2" stroke-width="4"/>
+  <rect x="728" y="645" width="44" height="30" rx="8" fill="none" stroke="#00B5E2" stroke-width="3"/>
+  <circle cx="741" cy="660" r="3" fill="#00B5E2"/>
+  <circle cx="750" cy="660" r="3" fill="#00B5E2"/>
+  <circle cx="759" cy="660" r="3" fill="#00B5E2"/>
+
+  <!-- Outcomes -->
+  <g stroke-width="3" fill="none">
+    <path d="M800 662 C 880 662, 880 590, 960 590" stroke="#00B5E2"/>
+    <path d="M800 662 C 880 662, 880 740, 960 740" stroke="#5e8aa6" stroke-dasharray="8 8"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <rect x="960" y="545" width="420" height="90" rx="10" fill="#0a3a66" stroke="#00B5E2" stroke-width="2"/>
+    <text x="985" y="585" fill="#ffffff" font-size="28" font-weight="bold">On contract</text>
+    <text x="985" y="618" fill="#cfe5f1" font-size="22">Approved supplier, contract price</text>
+    <rect x="960" y="695" width="420" height="90" rx="10" fill="#001a36" stroke="#5e8aa6" stroke-width="2"/>
+    <text x="985" y="735" fill="#7fb6d6" font-size="28" font-weight="bold">Buyer review</text>
+    <text x="985" y="768" fill="#cfe5f1" font-size="22">New needs, details captured</text>
+  </g>
+
+  <rect x="0" y="994" width="1500" height="6" fill="url(#accent)"/>
+</svg>
